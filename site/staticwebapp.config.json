@@ -1,0 +1,116 @@
+{
+  "routes": [
+    {
+      "route": "/noticias.html",
+      "redirect": "/ideas.html",
+      "statusCode": 301
+    },
+    {
+      "route": "/noticias",
+      "redirect": "/ideas.html",
+      "statusCode": 301
+    },
+    {
+      "route": "/articulos.html",
+      "redirect": "/ideas.html",
+      "statusCode": 301
+    },
+    {
+      "route": "/empresas",
+      "rewrite": "/empresas.html"
+    },
+    {
+      "route": "/diagnostico-360",
+      "rewrite": "/diagnostico-360.html"
+    },
+    {
+      "route": "/formacion",
+      "rewrite": "/formacion.html"
+    },
+    {
+      "route": "/territorio",
+      "rewrite": "/territorio.html"
+    },
+    {
+      "route": "/observatorios",
+      "rewrite": "/observatorios.html"
+    },
+    {
+      "route": "/gemelos-digitales",
+      "rewrite": "/gemelos-digitales.html"
+    },
+    {
+      "route": "/proyectos",
+      "rewrite": "/proyectos.html"
+    },
+    {
+      "route": "/brujula-rural",
+      "rewrite": "/brujula-rural.html"
+    },
+    {
+      "route": "/vista",
+      "rewrite": "/vista.html"
+    },
+    {
+      "route": "/laboratorio",
+      "rewrite": "/laboratorio.html"
+    },
+    {
+      "route": "/ideas",
+      "rewrite": "/ideas.html"
+    },
+    {
+      "route": "/avila-en-datos-01",
+      "rewrite": "/avila-en-datos-01.html"
+    },
+    {
+      "route": "/ideas-diagnostico-360",
+      "rewrite": "/ideas-diagnostico-360.html"
+    },
+    {
+      "route": "/quienes-somos",
+      "rewrite": "/quienes-somos.html"
+    },
+    {
+      "route": "/contacto",
+      "rewrite": "/contacto.html"
+    },
+    {
+      "route": "/aviso-legal",
+      "rewrite": "/aviso-legal.html"
+    },
+    {
+      "route": "/privacidad",
+      "rewrite": "/privacidad.html"
+    },
+    {
+      "route": "/cookies",
+      "rewrite": "/cookies.html"
+    }
+  ],
+  "navigationFallback": {
+    "rewrite": "/404.html",
+    "exclude": [
+      "/assets/*",
+      "/api/*",
+      "*.{css,js,png,jpg,ico,xml,txt,json}"
+    ]
+  },
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html",
+      "statusCode": 404
+    }
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+  },
+  "mimeTypes": {
+    ".json": "application/json"
+  },
+  "platform": {
+    "apiRuntime": "node:20"
+  }
+}

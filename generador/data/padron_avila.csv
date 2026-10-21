@@ -1,0 +1,3969 @@
+codigo_ine,municipio,anio,poblacion
+05001,Adanero,2010,283
+05001,Adanero,2011,292
+05001,Adanero,2012,266
+05001,Adanero,2013,216
+05001,Adanero,2014,204
+05001,Adanero,2015,231
+05001,Adanero,2016,220
+05001,Adanero,2017,211
+05001,Adanero,2018,202
+05001,Adanero,2019,196
+05001,Adanero,2020,211
+05001,Adanero,2021,196
+05001,Adanero,2022,214
+05001,Adanero,2023,204
+05001,Adanero,2024,208
+05001,Adanero,2025,207
+05002,"Adrada, La",2010,2702
+05002,"Adrada, La",2011,2680
+05002,"Adrada, La",2012,2704
+05002,"Adrada, La",2013,2705
+05002,"Adrada, La",2014,2663
+05002,"Adrada, La",2015,2640
+05002,"Adrada, La",2016,2619
+05002,"Adrada, La",2017,2583
+05002,"Adrada, La",2018,2517
+05002,"Adrada, La",2019,2480
+05002,"Adrada, La",2020,2539
+05002,"Adrada, La",2021,2757
+05002,"Adrada, La",2022,2750
+05002,"Adrada, La",2023,2727
+05002,"Adrada, La",2024,2796
+05002,"Adrada, La",2025,2853
+05005,Albornos,2010,235
+05005,Albornos,2011,228
+05005,Albornos,2012,218
+05005,Albornos,2013,205
+05005,Albornos,2014,205
+05005,Albornos,2015,205
+05005,Albornos,2016,206
+05005,Albornos,2017,199
+05005,Albornos,2018,190
+05005,Albornos,2019,183
+05005,Albornos,2020,177
+05005,Albornos,2021,172
+05005,Albornos,2022,172
+05005,Albornos,2023,175
+05005,Albornos,2024,175
+05005,Albornos,2025,170
+05007,Aldeanueva de Santa Cruz,2010,146
+05007,Aldeanueva de Santa Cruz,2011,145
+05007,Aldeanueva de Santa Cruz,2012,136
+05007,Aldeanueva de Santa Cruz,2013,135
+05007,Aldeanueva de Santa Cruz,2014,132
+05007,Aldeanueva de Santa Cruz,2015,123
+05007,Aldeanueva de Santa Cruz,2016,119
+05007,Aldeanueva de Santa Cruz,2017,120
+05007,Aldeanueva de Santa Cruz,2018,119
+05007,Aldeanueva de Santa Cruz,2019,118
+05007,Aldeanueva de Santa Cruz,2020,117
+05007,Aldeanueva de Santa Cruz,2021,113
+05007,Aldeanueva de Santa Cruz,2022,104
+05007,Aldeanueva de Santa Cruz,2023,100
+05007,Aldeanueva de Santa Cruz,2024,102
+05007,Aldeanueva de Santa Cruz,2025,100
+05008,Aldeaseca,2010,251
+05008,Aldeaseca,2011,270
+05008,Aldeaseca,2012,273
+05008,Aldeaseca,2013,253
+05008,Aldeaseca,2014,254
+05008,Aldeaseca,2015,262
+05008,Aldeaseca,2016,262
+05008,Aldeaseca,2017,255
+05008,Aldeaseca,2018,233
+05008,Aldeaseca,2019,238
+05008,Aldeaseca,2020,228
+05008,Aldeaseca,2021,219
+05008,Aldeaseca,2022,217
+05008,Aldeaseca,2023,210
+05008,Aldeaseca,2024,203
+05008,Aldeaseca,2025,211
+05010,"Aldehuela, La",2010,199
+05010,"Aldehuela, La",2011,200
+05010,"Aldehuela, La",2012,199
+05010,"Aldehuela, La",2013,186
+05010,"Aldehuela, La",2014,177
+05010,"Aldehuela, La",2015,173
+05010,"Aldehuela, La",2016,167
+05010,"Aldehuela, La",2017,172
+05010,"Aldehuela, La",2018,168
+05010,"Aldehuela, La",2019,162
+05010,"Aldehuela, La",2020,153
+05010,"Aldehuela, La",2021,147
+05010,"Aldehuela, La",2022,148
+05010,"Aldehuela, La",2023,148
+05010,"Aldehuela, La",2024,143
+05010,"Aldehuela, La",2025,141
+05012,Amavida,2010,177
+05012,Amavida,2011,174
+05012,Amavida,2012,176
+05012,Amavida,2013,156
+05012,Amavida,2014,154
+05012,Amavida,2015,147
+05012,Amavida,2016,144
+05012,Amavida,2017,139
+05012,Amavida,2018,135
+05012,Amavida,2019,132
+05012,Amavida,2020,127
+05012,Amavida,2021,128
+05012,Amavida,2022,133
+05012,Amavida,2023,135
+05012,Amavida,2024,133
+05012,Amavida,2025,131
+05013,"Arenal, El",2010,1017
+05013,"Arenal, El",2011,1060
+05013,"Arenal, El",2012,1046
+05013,"Arenal, El",2013,1022
+05013,"Arenal, El",2014,1004
+05013,"Arenal, El",2015,1011
+05013,"Arenal, El",2016,998
+05013,"Arenal, El",2017,996
+05013,"Arenal, El",2018,972
+05013,"Arenal, El",2019,973
+05013,"Arenal, El",2020,948
+05013,"Arenal, El",2021,943
+05013,"Arenal, El",2022,938
+05013,"Arenal, El",2023,964
+05013,"Arenal, El",2024,978
+05013,"Arenal, El",2025,961
+05014,Arenas de San Pedro,2010,6816
+05014,Arenas de San Pedro,2011,6933
+05014,Arenas de San Pedro,2012,6841
+05014,Arenas de San Pedro,2013,6795
+05014,Arenas de San Pedro,2014,6754
+05014,Arenas de San Pedro,2015,6671
+05014,Arenas de San Pedro,2016,6615
+05014,Arenas de San Pedro,2017,6556
+05014,Arenas de San Pedro,2018,6454
+05014,Arenas de San Pedro,2019,6377
+05014,Arenas de San Pedro,2020,6344
+05014,Arenas de San Pedro,2021,6434
+05014,Arenas de San Pedro,2022,6465
+05014,Arenas de San Pedro,2023,6464
+05014,Arenas de San Pedro,2024,6438
+05014,Arenas de San Pedro,2025,6460
+05015,Arevalillo,2010,117
+05015,Arevalillo,2011,114
+05015,Arevalillo,2012,101
+05015,Arevalillo,2013,92
+05015,Arevalillo,2014,87
+05015,Arevalillo,2015,92
+05015,Arevalillo,2016,86
+05015,Arevalillo,2017,78
+05015,Arevalillo,2018,75
+05015,Arevalillo,2019,73
+05015,Arevalillo,2020,69
+05015,Arevalillo,2021,67
+05015,Arevalillo,2022,68
+05015,Arevalillo,2023,60
+05015,Arevalillo,2024,58
+05015,Arevalillo,2025,58
+05016,Arévalo,2010,8114
+05016,Arévalo,2011,8099
+05016,Arévalo,2012,8118
+05016,Arévalo,2013,8203
+05016,Arévalo,2014,8165
+05016,Arévalo,2015,8172
+05016,Arévalo,2016,8123
+05016,Arévalo,2017,8087
+05016,Arévalo,2018,8069
+05016,Arévalo,2019,7986
+05016,Arévalo,2020,7960
+05016,Arévalo,2021,7881
+05016,Arévalo,2022,7884
+05016,Arévalo,2023,7768
+05016,Arévalo,2024,7830
+05016,Arévalo,2025,7851
+05017,Aveinte,2010,100
+05017,Aveinte,2011,97
+05017,Aveinte,2012,92
+05017,Aveinte,2013,86
+05017,Aveinte,2014,85
+05017,Aveinte,2015,84
+05017,Aveinte,2016,84
+05017,Aveinte,2017,83
+05017,Aveinte,2018,86
+05017,Aveinte,2019,86
+05017,Aveinte,2020,83
+05017,Aveinte,2021,82
+05017,Aveinte,2022,80
+05017,Aveinte,2023,75
+05017,Aveinte,2024,73
+05017,Aveinte,2025,67
+05018,Avellaneda,2010,26
+05018,Avellaneda,2011,30
+05018,Avellaneda,2012,30
+05018,Avellaneda,2013,31
+05018,Avellaneda,2014,32
+05018,Avellaneda,2015,29
+05018,Avellaneda,2016,32
+05018,Avellaneda,2017,29
+05018,Avellaneda,2018,26
+05018,Avellaneda,2019,24
+05018,Avellaneda,2020,26
+05018,Avellaneda,2021,26
+05018,Avellaneda,2022,27
+05018,Avellaneda,2023,24
+05018,Avellaneda,2024,23
+05018,Avellaneda,2025,23
+05019,Ávila,2010,58245
+05019,Ávila,2011,59008
+05019,Ávila,2012,58915
+05019,Ávila,2013,59258
+05019,Ávila,2014,58933
+05019,Ávila,2015,58358
+05019,Ávila,2016,58083
+05019,Ávila,2017,58149
+05019,Ávila,2018,57657
+05019,Ávila,2019,57744
+05019,Ávila,2020,58369
+05019,Ávila,2021,57949
+05019,Ávila,2022,57730
+05019,Ávila,2023,57741
+05019,Ávila,2024,58111
+05019,Ávila,2025,59107
+05021,"Barco de Ávila, El",2010,2771
+05021,"Barco de Ávila, El",2011,2729
+05021,"Barco de Ávila, El",2012,2715
+05021,"Barco de Ávila, El",2013,2653
+05021,"Barco de Ávila, El",2014,2652
+05021,"Barco de Ávila, El",2015,2576
+05021,"Barco de Ávila, El",2016,2474
+05021,"Barco de Ávila, El",2017,2436
+05021,"Barco de Ávila, El",2018,2368
+05021,"Barco de Ávila, El",2019,2312
+05021,"Barco de Ávila, El",2020,2330
+05021,"Barco de Ávila, El",2021,2298
+05021,"Barco de Ávila, El",2022,2249
+05021,"Barco de Ávila, El",2023,2276
+05021,"Barco de Ávila, El",2024,2297
+05021,"Barco de Ávila, El",2025,2308
+05022,"Barraco, El",2010,2101
+05022,"Barraco, El",2011,2077
+05022,"Barraco, El",2012,2085
+05022,"Barraco, El",2013,2033
+05022,"Barraco, El",2014,1989
+05022,"Barraco, El",2015,1968
+05022,"Barraco, El",2016,1923
+05022,"Barraco, El",2017,1886
+05022,"Barraco, El",2018,1889
+05022,"Barraco, El",2019,1861
+05022,"Barraco, El",2020,1893
+05022,"Barraco, El",2021,1973
+05022,"Barraco, El",2022,1956
+05022,"Barraco, El",2023,2005
+05022,"Barraco, El",2024,2027
+05022,"Barraco, El",2025,2086
+05023,Barromán,2010,217
+05023,Barromán,2011,207
+05023,Barromán,2012,199
+05023,Barromán,2013,197
+05023,Barromán,2014,195
+05023,Barromán,2015,196
+05023,Barromán,2016,184
+05023,Barromán,2017,183
+05023,Barromán,2018,186
+05023,Barromán,2019,185
+05023,Barromán,2020,185
+05023,Barromán,2021,181
+05023,Barromán,2022,176
+05023,Barromán,2023,176
+05023,Barromán,2024,175
+05023,Barromán,2025,174
+05024,Becedas,2010,286
+05024,Becedas,2011,270
+05024,Becedas,2012,261
+05024,Becedas,2013,250
+05024,Becedas,2014,243
+05024,Becedas,2015,236
+05024,Becedas,2016,230
+05024,Becedas,2017,219
+05024,Becedas,2018,206
+05024,Becedas,2019,196
+05024,Becedas,2020,191
+05024,Becedas,2021,183
+05024,Becedas,2022,172
+05024,Becedas,2023,164
+05024,Becedas,2024,151
+05024,Becedas,2025,146
+05025,Becedillas,2010,122
+05025,Becedillas,2011,115
+05025,Becedillas,2012,117
+05025,Becedillas,2013,114
+05025,Becedillas,2014,107
+05025,Becedillas,2015,103
+05025,Becedillas,2016,99
+05025,Becedillas,2017,95
+05025,Becedillas,2018,90
+05025,Becedillas,2019,84
+05025,Becedillas,2020,80
+05025,Becedillas,2021,77
+05025,Becedillas,2022,78
+05025,Becedillas,2023,70
+05025,Becedillas,2024,69
+05025,Becedillas,2025,70
+05026,Bercial de Zapardiel,2010,254
+05026,Bercial de Zapardiel,2011,251
+05026,Bercial de Zapardiel,2012,245
+05026,Bercial de Zapardiel,2013,224
+05026,Bercial de Zapardiel,2014,230
+05026,Bercial de Zapardiel,2015,221
+05026,Bercial de Zapardiel,2016,211
+05026,Bercial de Zapardiel,2017,206
+05026,Bercial de Zapardiel,2018,199
+05026,Bercial de Zapardiel,2019,200
+05026,Bercial de Zapardiel,2020,197
+05026,Bercial de Zapardiel,2021,195
+05026,Bercial de Zapardiel,2022,190
+05026,Bercial de Zapardiel,2023,178
+05026,Bercial de Zapardiel,2024,173
+05026,Bercial de Zapardiel,2025,166
+05027,"Berlanas, Las",2010,369
+05027,"Berlanas, Las",2011,369
+05027,"Berlanas, Las",2012,366
+05027,"Berlanas, Las",2013,348
+05027,"Berlanas, Las",2014,349
+05027,"Berlanas, Las",2015,330
+05027,"Berlanas, Las",2016,328
+05027,"Berlanas, Las",2017,324
+05027,"Berlanas, Las",2018,323
+05027,"Berlanas, Las",2019,319
+05027,"Berlanas, Las",2020,329
+05027,"Berlanas, Las",2021,334
+05027,"Berlanas, Las",2022,338
+05027,"Berlanas, Las",2023,326
+05027,"Berlanas, Las",2024,323
+05027,"Berlanas, Las",2025,323
+05029,Bernuy-Zapardiel,2010,145
+05029,Bernuy-Zapardiel,2011,143
+05029,Bernuy-Zapardiel,2012,138
+05029,Bernuy-Zapardiel,2013,136
+05029,Bernuy-Zapardiel,2014,136
+05029,Bernuy-Zapardiel,2015,131
+05029,Bernuy-Zapardiel,2016,130
+05029,Bernuy-Zapardiel,2017,121
+05029,Bernuy-Zapardiel,2018,108
+05029,Bernuy-Zapardiel,2019,102
+05029,Bernuy-Zapardiel,2020,97
+05029,Bernuy-Zapardiel,2021,90
+05029,Bernuy-Zapardiel,2022,90
+05029,Bernuy-Zapardiel,2023,88
+05029,Bernuy-Zapardiel,2024,84
+05029,Bernuy-Zapardiel,2025,79
+05030,Berrocalejo de Aragona,2010,50
+05030,Berrocalejo de Aragona,2011,49
+05030,Berrocalejo de Aragona,2012,52
+05030,Berrocalejo de Aragona,2013,44
+05030,Berrocalejo de Aragona,2014,46
+05030,Berrocalejo de Aragona,2015,51
+05030,Berrocalejo de Aragona,2016,48
+05030,Berrocalejo de Aragona,2017,39
+05030,Berrocalejo de Aragona,2018,43
+05030,Berrocalejo de Aragona,2019,46
+05030,Berrocalejo de Aragona,2020,49
+05030,Berrocalejo de Aragona,2021,49
+05030,Berrocalejo de Aragona,2022,53
+05030,Berrocalejo de Aragona,2023,48
+05030,Berrocalejo de Aragona,2024,56
+05030,Berrocalejo de Aragona,2025,55
+05033,Blascomillán,2010,223
+05033,Blascomillán,2011,212
+05033,Blascomillán,2012,207
+05033,Blascomillán,2013,202
+05033,Blascomillán,2014,198
+05033,Blascomillán,2015,197
+05033,Blascomillán,2016,201
+05033,Blascomillán,2017,199
+05033,Blascomillán,2018,193
+05033,Blascomillán,2019,193
+05033,Blascomillán,2020,181
+05033,Blascomillán,2021,181
+05033,Blascomillán,2022,173
+05033,Blascomillán,2023,169
+05033,Blascomillán,2024,170
+05033,Blascomillán,2025,169
+05034,Blasconuño de Matacabras,2010,18
+05034,Blasconuño de Matacabras,2011,19
+05034,Blasconuño de Matacabras,2012,18
+05034,Blasconuño de Matacabras,2013,15
+05034,Blasconuño de Matacabras,2014,16
+05034,Blasconuño de Matacabras,2015,15
+05034,Blasconuño de Matacabras,2016,14
+05034,Blasconuño de Matacabras,2017,14
+05034,Blasconuño de Matacabras,2018,16
+05034,Blasconuño de Matacabras,2019,16
+05034,Blasconuño de Matacabras,2020,14
+05034,Blasconuño de Matacabras,2021,14
+05034,Blasconuño de Matacabras,2022,14
+05034,Blasconuño de Matacabras,2023,15
+05034,Blasconuño de Matacabras,2024,14
+05034,Blasconuño de Matacabras,2025,14
+05035,Blascosancho,2010,124
+05035,Blascosancho,2011,105
+05035,Blascosancho,2012,102
+05035,Blascosancho,2013,106
+05035,Blascosancho,2014,120
+05035,Blascosancho,2015,117
+05035,Blascosancho,2016,109
+05035,Blascosancho,2017,106
+05035,Blascosancho,2018,114
+05035,Blascosancho,2019,105
+05035,Blascosancho,2020,96
+05035,Blascosancho,2021,101
+05035,Blascosancho,2022,99
+05035,Blascosancho,2023,106
+05035,Blascosancho,2024,100
+05035,Blascosancho,2025,85
+05036,"Bohodón, El",2010,152
+05036,"Bohodón, El",2011,149
+05036,"Bohodón, El",2012,136
+05036,"Bohodón, El",2013,133
+05036,"Bohodón, El",2014,128
+05036,"Bohodón, El",2015,129
+05036,"Bohodón, El",2016,130
+05036,"Bohodón, El",2017,126
+05036,"Bohodón, El",2018,126
+05036,"Bohodón, El",2019,120
+05036,"Bohodón, El",2020,117
+05036,"Bohodón, El",2021,117
+05036,"Bohodón, El",2022,111
+05036,"Bohodón, El",2023,107
+05036,"Bohodón, El",2024,110
+05036,"Bohodón, El",2025,104
+05037,Bohoyo,2010,339
+05037,Bohoyo,2011,337
+05037,Bohoyo,2012,328
+05037,Bohoyo,2013,329
+05037,Bohoyo,2014,312
+05037,Bohoyo,2015,304
+05037,Bohoyo,2016,283
+05037,Bohoyo,2017,261
+05037,Bohoyo,2018,248
+05037,Bohoyo,2019,237
+05037,Bohoyo,2020,232
+05037,Bohoyo,2021,231
+05037,Bohoyo,2022,230
+05037,Bohoyo,2023,215
+05037,Bohoyo,2024,214
+05037,Bohoyo,2025,205
+05038,Bonilla de la Sierra,2010,132
+05038,Bonilla de la Sierra,2011,134
+05038,Bonilla de la Sierra,2012,134
+05038,Bonilla de la Sierra,2013,122
+05038,Bonilla de la Sierra,2014,124
+05038,Bonilla de la Sierra,2015,129
+05038,Bonilla de la Sierra,2016,123
+05038,Bonilla de la Sierra,2017,124
+05038,Bonilla de la Sierra,2018,120
+05038,Bonilla de la Sierra,2019,120
+05038,Bonilla de la Sierra,2020,125
+05038,Bonilla de la Sierra,2021,131
+05038,Bonilla de la Sierra,2022,124
+05038,Bonilla de la Sierra,2023,180
+05038,Bonilla de la Sierra,2024,163
+05038,Bonilla de la Sierra,2025,139
+05039,Brabos,2010,58
+05039,Brabos,2011,58
+05039,Brabos,2012,55
+05039,Brabos,2013,48
+05039,Brabos,2014,49
+05039,Brabos,2015,49
+05039,Brabos,2016,49
+05039,Brabos,2017,47
+05039,Brabos,2018,44
+05039,Brabos,2019,46
+05039,Brabos,2020,43
+05039,Brabos,2021,42
+05039,Brabos,2022,41
+05039,Brabos,2023,39
+05039,Brabos,2024,35
+05039,Brabos,2025,34
+05040,Bularros,2010,85
+05040,Bularros,2011,84
+05040,Bularros,2012,80
+05040,Bularros,2013,74
+05040,Bularros,2014,71
+05040,Bularros,2015,69
+05040,Bularros,2016,69
+05040,Bularros,2017,68
+05040,Bularros,2018,65
+05040,Bularros,2019,66
+05040,Bularros,2020,66
+05040,Bularros,2021,63
+05040,Bularros,2022,59
+05040,Bularros,2023,57
+05040,Bularros,2024,55
+05040,Bularros,2025,55
+05041,Burgohondo,2010,1279
+05041,Burgohondo,2011,1278
+05041,Burgohondo,2012,1300
+05041,Burgohondo,2013,1255
+05041,Burgohondo,2014,1241
+05041,Burgohondo,2015,1228
+05041,Burgohondo,2016,1208
+05041,Burgohondo,2017,1225
+05041,Burgohondo,2018,1196
+05041,Burgohondo,2019,1195
+05041,Burgohondo,2020,1180
+05041,Burgohondo,2021,1231
+05041,Burgohondo,2022,1196
+05041,Burgohondo,2023,1240
+05041,Burgohondo,2024,1249
+05041,Burgohondo,2025,1269
+05042,Cabezas de Alambre,2010,182
+05042,Cabezas de Alambre,2011,180
+05042,Cabezas de Alambre,2012,179
+05042,Cabezas de Alambre,2013,173
+05042,Cabezas de Alambre,2014,169
+05042,Cabezas de Alambre,2015,168
+05042,Cabezas de Alambre,2016,165
+05042,Cabezas de Alambre,2017,158
+05042,Cabezas de Alambre,2018,157
+05042,Cabezas de Alambre,2019,157
+05042,Cabezas de Alambre,2020,161
+05042,Cabezas de Alambre,2021,160
+05042,Cabezas de Alambre,2022,157
+05042,Cabezas de Alambre,2023,156
+05042,Cabezas de Alambre,2024,153
+05042,Cabezas de Alambre,2025,152
+05043,Cabezas del Pozo,2010,95
+05043,Cabezas del Pozo,2011,94
+05043,Cabezas del Pozo,2012,84
+05043,Cabezas del Pozo,2013,77
+05043,Cabezas del Pozo,2014,84
+05043,Cabezas del Pozo,2015,88
+05043,Cabezas del Pozo,2016,84
+05043,Cabezas del Pozo,2017,83
+05043,Cabezas del Pozo,2018,84
+05043,Cabezas del Pozo,2019,75
+05043,Cabezas del Pozo,2020,70
+05043,Cabezas del Pozo,2021,68
+05043,Cabezas del Pozo,2022,79
+05043,Cabezas del Pozo,2023,89
+05043,Cabezas del Pozo,2024,82
+05043,Cabezas del Pozo,2025,80
+05044,Cabezas del Villar,2010,342
+05044,Cabezas del Villar,2011,329
+05044,Cabezas del Villar,2012,308
+05044,Cabezas del Villar,2013,288
+05044,Cabezas del Villar,2014,271
+05044,Cabezas del Villar,2015,261
+05044,Cabezas del Villar,2016,283
+05044,Cabezas del Villar,2017,296
+05044,Cabezas del Villar,2018,275
+05044,Cabezas del Villar,2019,260
+05044,Cabezas del Villar,2020,257
+05044,Cabezas del Villar,2021,257
+05044,Cabezas del Villar,2022,244
+05044,Cabezas del Villar,2023,234
+05044,Cabezas del Villar,2024,224
+05044,Cabezas del Villar,2025,217
+05045,Cabizuela,2010,117
+05045,Cabizuela,2011,116
+05045,Cabizuela,2012,111
+05045,Cabizuela,2013,104
+05045,Cabizuela,2014,100
+05045,Cabizuela,2015,98
+05045,Cabizuela,2016,96
+05045,Cabizuela,2017,94
+05045,Cabizuela,2018,82
+05045,Cabizuela,2019,84
+05045,Cabizuela,2020,79
+05045,Cabizuela,2021,80
+05045,Cabizuela,2022,85
+05045,Cabizuela,2023,88
+05045,Cabizuela,2024,88
+05045,Cabizuela,2025,89
+05046,Canales,2010,53
+05046,Canales,2011,50
+05046,Canales,2012,47
+05046,Canales,2013,47
+05046,Canales,2014,53
+05046,Canales,2015,56
+05046,Canales,2016,52
+05046,Canales,2017,49
+05046,Canales,2018,48
+05046,Canales,2019,45
+05046,Canales,2020,42
+05046,Canales,2021,39
+05046,Canales,2022,37
+05046,Canales,2023,36
+05046,Canales,2024,35
+05046,Canales,2025,42
+05047,Candeleda,2010,5221
+05047,Candeleda,2011,5213
+05047,Candeleda,2012,5233
+05047,Candeleda,2013,5177
+05047,Candeleda,2014,5143
+05047,Candeleda,2015,5104
+05047,Candeleda,2016,5034
+05047,Candeleda,2017,5002
+05047,Candeleda,2018,4998
+05047,Candeleda,2019,5018
+05047,Candeleda,2020,5025
+05047,Candeleda,2021,5049
+05047,Candeleda,2022,5044
+05047,Candeleda,2023,5001
+05047,Candeleda,2024,5031
+05047,Candeleda,2025,5003
+05048,Cantiveros,2010,146
+05048,Cantiveros,2011,139
+05048,Cantiveros,2012,144
+05048,Cantiveros,2013,138
+05048,Cantiveros,2014,132
+05048,Cantiveros,2015,126
+05048,Cantiveros,2016,120
+05048,Cantiveros,2017,115
+05048,Cantiveros,2018,112
+05048,Cantiveros,2019,103
+05048,Cantiveros,2020,98
+05048,Cantiveros,2021,100
+05048,Cantiveros,2022,97
+05048,Cantiveros,2023,97
+05048,Cantiveros,2024,99
+05048,Cantiveros,2025,102
+05049,Cardeñosa,2010,525
+05049,Cardeñosa,2011,513
+05049,Cardeñosa,2012,492
+05049,Cardeñosa,2013,482
+05049,Cardeñosa,2014,473
+05049,Cardeñosa,2015,454
+05049,Cardeñosa,2016,450
+05049,Cardeñosa,2017,440
+05049,Cardeñosa,2018,452
+05049,Cardeñosa,2019,447
+05049,Cardeñosa,2020,435
+05049,Cardeñosa,2021,427
+05049,Cardeñosa,2022,425
+05049,Cardeñosa,2023,419
+05049,Cardeñosa,2024,419
+05049,Cardeñosa,2025,430
+05051,"Carrera, La",2010,212
+05051,"Carrera, La",2011,216
+05051,"Carrera, La",2012,210
+05051,"Carrera, La",2013,205
+05051,"Carrera, La",2014,203
+05051,"Carrera, La",2015,201
+05051,"Carrera, La",2016,192
+05051,"Carrera, La",2017,184
+05051,"Carrera, La",2018,181
+05051,"Carrera, La",2019,175
+05051,"Carrera, La",2020,167
+05051,"Carrera, La",2021,164
+05051,"Carrera, La",2022,157
+05051,"Carrera, La",2023,161
+05051,"Carrera, La",2024,160
+05051,"Carrera, La",2025,155
+05052,Casas del Puerto,2010,115
+05052,Casas del Puerto,2011,112
+05052,Casas del Puerto,2012,105
+05052,Casas del Puerto,2013,104
+05052,Casas del Puerto,2014,101
+05052,Casas del Puerto,2015,100
+05052,Casas del Puerto,2016,98
+05052,Casas del Puerto,2017,99
+05052,Casas del Puerto,2018,92
+05052,Casas del Puerto,2019,89
+05052,Casas del Puerto,2020,85
+05052,Casas del Puerto,2021,83
+05052,Casas del Puerto,2022,80
+05052,Casas del Puerto,2023,85
+05052,Casas del Puerto,2024,83
+05052,Casas del Puerto,2025,80
+05053,Casasola,2010,101
+05053,Casasola,2011,98
+05053,Casasola,2012,88
+05053,Casasola,2013,81
+05053,Casasola,2014,81
+05053,Casasola,2015,78
+05053,Casasola,2016,74
+05053,Casasola,2017,84
+05053,Casasola,2018,84
+05053,Casasola,2019,75
+05053,Casasola,2020,73
+05053,Casasola,2021,68
+05053,Casasola,2022,67
+05053,Casasola,2023,66
+05053,Casasola,2024,63
+05053,Casasola,2025,67
+05054,Casavieja,2010,1568
+05054,Casavieja,2011,1574
+05054,Casavieja,2012,1575
+05054,Casavieja,2013,1560
+05054,Casavieja,2014,1536
+05054,Casavieja,2015,1507
+05054,Casavieja,2016,1479
+05054,Casavieja,2017,1468
+05054,Casavieja,2018,1429
+05054,Casavieja,2019,1424
+05054,Casavieja,2020,1434
+05054,Casavieja,2021,1422
+05054,Casavieja,2022,1418
+05054,Casavieja,2023,1410
+05054,Casavieja,2024,1394
+05054,Casavieja,2025,1362
+05055,Casillas,2010,850
+05055,Casillas,2011,841
+05055,Casillas,2012,799
+05055,Casillas,2013,752
+05055,Casillas,2014,721
+05055,Casillas,2015,704
+05055,Casillas,2016,672
+05055,Casillas,2017,650
+05055,Casillas,2018,637
+05055,Casillas,2019,638
+05055,Casillas,2020,640
+05055,Casillas,2021,646
+05055,Casillas,2022,649
+05055,Casillas,2023,663
+05055,Casillas,2024,669
+05055,Casillas,2025,673
+05056,Castellanos de Zapardiel,2010,103
+05056,Castellanos de Zapardiel,2011,102
+05056,Castellanos de Zapardiel,2012,107
+05056,Castellanos de Zapardiel,2013,102
+05056,Castellanos de Zapardiel,2014,98
+05056,Castellanos de Zapardiel,2015,97
+05056,Castellanos de Zapardiel,2016,97
+05056,Castellanos de Zapardiel,2017,95
+05056,Castellanos de Zapardiel,2018,95
+05056,Castellanos de Zapardiel,2019,97
+05056,Castellanos de Zapardiel,2020,94
+05056,Castellanos de Zapardiel,2021,94
+05056,Castellanos de Zapardiel,2022,90
+05056,Castellanos de Zapardiel,2023,135
+05056,Castellanos de Zapardiel,2024,113
+05056,Castellanos de Zapardiel,2025,106
+05057,Cebreros,2010,3444
+05057,Cebreros,2011,3529
+05057,Cebreros,2012,3478
+05057,Cebreros,2013,3370
+05057,Cebreros,2014,3302
+05057,Cebreros,2015,3232
+05057,Cebreros,2016,3188
+05057,Cebreros,2017,3100
+05057,Cebreros,2018,3056
+05057,Cebreros,2019,3120
+05057,Cebreros,2020,3152
+05057,Cebreros,2021,3246
+05057,Cebreros,2022,3213
+05057,Cebreros,2023,3256
+05057,Cebreros,2024,3239
+05057,Cebreros,2025,3345
+05058,Cepeda la Mora,2010,96
+05058,Cepeda la Mora,2011,93
+05058,Cepeda la Mora,2012,89
+05058,Cepeda la Mora,2013,88
+05058,Cepeda la Mora,2014,87
+05058,Cepeda la Mora,2015,85
+05058,Cepeda la Mora,2016,82
+05058,Cepeda la Mora,2017,80
+05058,Cepeda la Mora,2018,76
+05058,Cepeda la Mora,2019,74
+05058,Cepeda la Mora,2020,74
+05058,Cepeda la Mora,2021,70
+05058,Cepeda la Mora,2022,74
+05058,Cepeda la Mora,2023,67
+05058,Cepeda la Mora,2024,66
+05058,Cepeda la Mora,2025,63
+05059,Cillán,2010,119
+05059,Cillán,2011,119
+05059,Cillán,2012,114
+05059,Cillán,2013,108
+05059,Cillán,2014,104
+05059,Cillán,2015,110
+05059,Cillán,2016,112
+05059,Cillán,2017,108
+05059,Cillán,2018,100
+05059,Cillán,2019,93
+05059,Cillán,2020,88
+05059,Cillán,2021,82
+05059,Cillán,2022,75
+05059,Cillán,2023,72
+05059,Cillán,2024,79
+05059,Cillán,2025,84
+05060,Cisla,2010,150
+05060,Cisla,2011,143
+05060,Cisla,2012,137
+05060,Cisla,2013,126
+05060,Cisla,2014,122
+05060,Cisla,2015,118
+05060,Cisla,2016,115
+05060,Cisla,2017,110
+05060,Cisla,2018,109
+05060,Cisla,2019,102
+05060,Cisla,2020,98
+05060,Cisla,2021,104
+05060,Cisla,2022,102
+05060,Cisla,2023,99
+05060,Cisla,2024,102
+05060,Cisla,2025,107
+05061,"Colilla, La",2010,325
+05061,"Colilla, La",2011,345
+05061,"Colilla, La",2012,344
+05061,"Colilla, La",2013,343
+05061,"Colilla, La",2014,336
+05061,"Colilla, La",2015,331
+05061,"Colilla, La",2016,321
+05061,"Colilla, La",2017,328
+05061,"Colilla, La",2018,329
+05061,"Colilla, La",2019,336
+05061,"Colilla, La",2020,335
+05061,"Colilla, La",2021,341
+05061,"Colilla, La",2022,358
+05061,"Colilla, La",2023,366
+05061,"Colilla, La",2024,375
+05061,"Colilla, La",2025,375
+05062,Collado de Contreras,2010,215
+05062,Collado de Contreras,2011,234
+05062,Collado de Contreras,2012,224
+05062,Collado de Contreras,2013,210
+05062,Collado de Contreras,2014,203
+05062,Collado de Contreras,2015,192
+05062,Collado de Contreras,2016,183
+05062,Collado de Contreras,2017,181
+05062,Collado de Contreras,2018,179
+05062,Collado de Contreras,2019,168
+05062,Collado de Contreras,2020,160
+05062,Collado de Contreras,2021,158
+05062,Collado de Contreras,2022,148
+05062,Collado de Contreras,2023,143
+05062,Collado de Contreras,2024,145
+05062,Collado de Contreras,2025,147
+05063,Collado del Mirón,2010,43
+05063,Collado del Mirón,2011,45
+05063,Collado del Mirón,2012,44
+05063,Collado del Mirón,2013,38
+05063,Collado del Mirón,2014,36
+05063,Collado del Mirón,2015,35
+05063,Collado del Mirón,2016,33
+05063,Collado del Mirón,2017,35
+05063,Collado del Mirón,2018,32
+05063,Collado del Mirón,2019,32
+05063,Collado del Mirón,2020,31
+05063,Collado del Mirón,2021,29
+05063,Collado del Mirón,2022,27
+05063,Collado del Mirón,2023,24
+05063,Collado del Mirón,2024,20
+05063,Collado del Mirón,2025,18
+05064,Constanzana,2010,123
+05064,Constanzana,2011,124
+05064,Constanzana,2012,125
+05064,Constanzana,2013,123
+05064,Constanzana,2014,118
+05064,Constanzana,2015,116
+05064,Constanzana,2016,112
+05064,Constanzana,2017,109
+05064,Constanzana,2018,106
+05064,Constanzana,2019,108
+05064,Constanzana,2020,105
+05064,Constanzana,2021,107
+05064,Constanzana,2022,101
+05064,Constanzana,2023,98
+05064,Constanzana,2024,99
+05064,Constanzana,2025,104
+05065,Crespos,2010,571
+05065,Crespos,2011,547
+05065,Crespos,2012,535
+05065,Crespos,2013,528
+05065,Crespos,2014,518
+05065,Crespos,2015,526
+05065,Crespos,2016,515
+05065,Crespos,2017,516
+05065,Crespos,2018,496
+05065,Crespos,2019,495
+05065,Crespos,2020,493
+05065,Crespos,2021,494
+05065,Crespos,2022,481
+05065,Crespos,2023,465
+05065,Crespos,2024,482
+05065,Crespos,2025,463
+05066,Cuevas del Valle,2010,537
+05066,Cuevas del Valle,2011,538
+05066,Cuevas del Valle,2012,540
+05066,Cuevas del Valle,2013,541
+05066,Cuevas del Valle,2014,531
+05066,Cuevas del Valle,2015,516
+05066,Cuevas del Valle,2016,507
+05066,Cuevas del Valle,2017,492
+05066,Cuevas del Valle,2018,491
+05066,Cuevas del Valle,2019,484
+05066,Cuevas del Valle,2020,475
+05066,Cuevas del Valle,2021,514
+05066,Cuevas del Valle,2022,523
+05066,Cuevas del Valle,2023,508
+05066,Cuevas del Valle,2024,517
+05066,Cuevas del Valle,2025,506
+05067,Chamartín,2010,89
+05067,Chamartín,2011,92
+05067,Chamartín,2012,89
+05067,Chamartín,2013,76
+05067,Chamartín,2014,75
+05067,Chamartín,2015,92
+05067,Chamartín,2016,88
+05067,Chamartín,2017,82
+05067,Chamartín,2018,79
+05067,Chamartín,2019,76
+05067,Chamartín,2020,74
+05067,Chamartín,2021,68
+05067,Chamartín,2022,63
+05067,Chamartín,2023,61
+05067,Chamartín,2024,62
+05067,Chamartín,2025,61
+05069,Donjimeno,2010,103
+05069,Donjimeno,2011,107
+05069,Donjimeno,2012,94
+05069,Donjimeno,2013,92
+05069,Donjimeno,2014,88
+05069,Donjimeno,2015,82
+05069,Donjimeno,2016,80
+05069,Donjimeno,2017,79
+05069,Donjimeno,2018,79
+05069,Donjimeno,2019,78
+05069,Donjimeno,2020,77
+05069,Donjimeno,2021,72
+05069,Donjimeno,2022,69
+05069,Donjimeno,2023,76
+05069,Donjimeno,2024,72
+05069,Donjimeno,2025,69
+05070,Donvidas,2010,44
+05070,Donvidas,2011,45
+05070,Donvidas,2012,41
+05070,Donvidas,2013,43
+05070,Donvidas,2014,41
+05070,Donvidas,2015,37
+05070,Donvidas,2016,36
+05070,Donvidas,2017,36
+05070,Donvidas,2018,33
+05070,Donvidas,2019,34
+05070,Donvidas,2020,30
+05070,Donvidas,2021,30
+05070,Donvidas,2022,30
+05070,Donvidas,2023,31
+05070,Donvidas,2024,36
+05070,Donvidas,2025,31
+05072,Espinosa de los Caballeros,2010,111
+05072,Espinosa de los Caballeros,2011,111
+05072,Espinosa de los Caballeros,2012,108
+05072,Espinosa de los Caballeros,2013,99
+05072,Espinosa de los Caballeros,2014,101
+05072,Espinosa de los Caballeros,2015,102
+05072,Espinosa de los Caballeros,2016,97
+05072,Espinosa de los Caballeros,2017,96
+05072,Espinosa de los Caballeros,2018,106
+05072,Espinosa de los Caballeros,2019,114
+05072,Espinosa de los Caballeros,2020,112
+05072,Espinosa de los Caballeros,2021,109
+05072,Espinosa de los Caballeros,2022,104
+05072,Espinosa de los Caballeros,2023,102
+05072,Espinosa de los Caballeros,2024,97
+05072,Espinosa de los Caballeros,2025,104
+05073,Flores de Ávila,2010,362
+05073,Flores de Ávila,2011,347
+05073,Flores de Ávila,2012,339
+05073,Flores de Ávila,2013,342
+05073,Flores de Ávila,2014,326
+05073,Flores de Ávila,2015,320
+05073,Flores de Ávila,2016,314
+05073,Flores de Ávila,2017,321
+05073,Flores de Ávila,2018,307
+05073,Flores de Ávila,2019,306
+05073,Flores de Ávila,2020,295
+05073,Flores de Ávila,2021,287
+05073,Flores de Ávila,2022,279
+05073,Flores de Ávila,2023,271
+05073,Flores de Ávila,2024,270
+05073,Flores de Ávila,2025,262
+05074,Fontiveros,2010,856
+05074,Fontiveros,2011,842
+05074,Fontiveros,2012,828
+05074,Fontiveros,2013,821
+05074,Fontiveros,2014,798
+05074,Fontiveros,2015,770
+05074,Fontiveros,2016,758
+05074,Fontiveros,2017,754
+05074,Fontiveros,2018,751
+05074,Fontiveros,2019,748
+05074,Fontiveros,2020,749
+05074,Fontiveros,2021,734
+05074,Fontiveros,2022,719
+05074,Fontiveros,2023,716
+05074,Fontiveros,2024,725
+05074,Fontiveros,2025,715
+05075,Fresnedilla,2010,116
+05075,Fresnedilla,2011,108
+05075,Fresnedilla,2012,112
+05075,Fresnedilla,2013,110
+05075,Fresnedilla,2014,122
+05075,Fresnedilla,2015,131
+05075,Fresnedilla,2016,122
+05075,Fresnedilla,2017,127
+05075,Fresnedilla,2018,121
+05075,Fresnedilla,2019,116
+05075,Fresnedilla,2020,107
+05075,Fresnedilla,2021,110
+05075,Fresnedilla,2022,106
+05075,Fresnedilla,2023,106
+05075,Fresnedilla,2024,97
+05075,Fresnedilla,2025,92
+05076,"Fresno, El",2010,546
+05076,"Fresno, El",2011,568
+05076,"Fresno, El",2012,579
+05076,"Fresno, El",2013,593
+05076,"Fresno, El",2014,592
+05076,"Fresno, El",2015,601
+05076,"Fresno, El",2016,597
+05076,"Fresno, El",2017,597
+05076,"Fresno, El",2018,601
+05076,"Fresno, El",2019,589
+05076,"Fresno, El",2020,582
+05076,"Fresno, El",2021,589
+05076,"Fresno, El",2022,593
+05076,"Fresno, El",2023,595
+05076,"Fresno, El",2024,591
+05076,"Fresno, El",2025,579
+05077,Fuente el Saúz,2010,252
+05077,Fuente el Saúz,2011,240
+05077,Fuente el Saúz,2012,192
+05077,Fuente el Saúz,2013,196
+05077,Fuente el Saúz,2014,189
+05077,Fuente el Saúz,2015,182
+05077,Fuente el Saúz,2016,173
+05077,Fuente el Saúz,2017,170
+05077,Fuente el Saúz,2018,165
+05077,Fuente el Saúz,2019,170
+05077,Fuente el Saúz,2020,159
+05077,Fuente el Saúz,2021,157
+05077,Fuente el Saúz,2022,160
+05077,Fuente el Saúz,2023,158
+05077,Fuente el Saúz,2024,151
+05077,Fuente el Saúz,2025,146
+05078,Fuentes de Año,2010,153
+05078,Fuentes de Año,2011,143
+05078,Fuentes de Año,2012,135
+05078,Fuentes de Año,2013,130
+05078,Fuentes de Año,2014,131
+05078,Fuentes de Año,2015,126
+05078,Fuentes de Año,2016,117
+05078,Fuentes de Año,2017,108
+05078,Fuentes de Año,2018,105
+05078,Fuentes de Año,2019,100
+05078,Fuentes de Año,2020,95
+05078,Fuentes de Año,2021,96
+05078,Fuentes de Año,2022,92
+05078,Fuentes de Año,2023,89
+05078,Fuentes de Año,2024,88
+05078,Fuentes de Año,2025,90
+05079,Gallegos de Altamiros,2010,61
+05079,Gallegos de Altamiros,2011,52
+05079,Gallegos de Altamiros,2012,60
+05079,Gallegos de Altamiros,2013,71
+05079,Gallegos de Altamiros,2014,68
+05079,Gallegos de Altamiros,2015,72
+05079,Gallegos de Altamiros,2016,69
+05079,Gallegos de Altamiros,2017,65
+05079,Gallegos de Altamiros,2018,63
+05079,Gallegos de Altamiros,2019,70
+05079,Gallegos de Altamiros,2020,66
+05079,Gallegos de Altamiros,2021,63
+05079,Gallegos de Altamiros,2022,58
+05079,Gallegos de Altamiros,2023,58
+05079,Gallegos de Altamiros,2024,60
+05079,Gallegos de Altamiros,2025,61
+05080,Gallegos de Sobrinos,2010,77
+05080,Gallegos de Sobrinos,2011,70
+05080,Gallegos de Sobrinos,2012,72
+05080,Gallegos de Sobrinos,2013,66
+05080,Gallegos de Sobrinos,2014,62
+05080,Gallegos de Sobrinos,2015,56
+05080,Gallegos de Sobrinos,2016,55
+05080,Gallegos de Sobrinos,2017,48
+05080,Gallegos de Sobrinos,2018,43
+05080,Gallegos de Sobrinos,2019,42
+05080,Gallegos de Sobrinos,2020,40
+05080,Gallegos de Sobrinos,2021,36
+05080,Gallegos de Sobrinos,2022,47
+05080,Gallegos de Sobrinos,2023,46
+05080,Gallegos de Sobrinos,2024,45
+05080,Gallegos de Sobrinos,2025,42
+05081,Garganta del Villar,2010,49
+05081,Garganta del Villar,2011,49
+05081,Garganta del Villar,2012,43
+05081,Garganta del Villar,2013,41
+05081,Garganta del Villar,2014,40
+05081,Garganta del Villar,2015,40
+05081,Garganta del Villar,2016,41
+05081,Garganta del Villar,2017,41
+05081,Garganta del Villar,2018,40
+05081,Garganta del Villar,2019,39
+05081,Garganta del Villar,2020,39
+05081,Garganta del Villar,2021,42
+05081,Garganta del Villar,2022,41
+05081,Garganta del Villar,2023,41
+05081,Garganta del Villar,2024,39
+05081,Garganta del Villar,2025,37
+05082,Gavilanes,2010,629
+05082,Gavilanes,2011,649
+05082,Gavilanes,2012,651
+05082,Gavilanes,2013,653
+05082,Gavilanes,2014,643
+05082,Gavilanes,2015,619
+05082,Gavilanes,2016,615
+05082,Gavilanes,2017,598
+05082,Gavilanes,2018,587
+05082,Gavilanes,2019,586
+05082,Gavilanes,2020,563
+05082,Gavilanes,2021,576
+05082,Gavilanes,2022,573
+05082,Gavilanes,2023,547
+05082,Gavilanes,2024,529
+05082,Gavilanes,2025,523
+05083,Gemuño,2010,166
+05083,Gemuño,2011,162
+05083,Gemuño,2012,164
+05083,Gemuño,2013,146
+05083,Gemuño,2014,161
+05083,Gemuño,2015,169
+05083,Gemuño,2016,161
+05083,Gemuño,2017,161
+05083,Gemuño,2018,155
+05083,Gemuño,2019,156
+05083,Gemuño,2020,152
+05083,Gemuño,2021,147
+05083,Gemuño,2022,154
+05083,Gemuño,2023,150
+05083,Gemuño,2024,142
+05083,Gemuño,2025,147
+05084,Gilbuena,2010,88
+05084,Gilbuena,2011,85
+05084,Gilbuena,2012,88
+05084,Gilbuena,2013,80
+05084,Gilbuena,2014,77
+05084,Gilbuena,2015,73
+05084,Gilbuena,2016,74
+05084,Gilbuena,2017,70
+05084,Gilbuena,2018,68
+05084,Gilbuena,2019,64
+05084,Gilbuena,2020,60
+05084,Gilbuena,2021,60
+05084,Gilbuena,2022,58
+05084,Gilbuena,2023,49
+05084,Gilbuena,2024,47
+05084,Gilbuena,2025,45
+05085,Gil García,2010,39
+05085,Gil García,2011,39
+05085,Gil García,2012,40
+05085,Gil García,2013,38
+05085,Gil García,2014,41
+05085,Gil García,2015,43
+05085,Gil García,2016,41
+05085,Gil García,2017,39
+05085,Gil García,2018,36
+05085,Gil García,2019,35
+05085,Gil García,2020,38
+05085,Gil García,2021,42
+05085,Gil García,2022,41
+05085,Gil García,2023,44
+05085,Gil García,2024,48
+05085,Gil García,2025,45
+05086,Gimialcón,2010,97
+05086,Gimialcón,2011,94
+05086,Gimialcón,2012,94
+05086,Gimialcón,2013,90
+05086,Gimialcón,2014,86
+05086,Gimialcón,2015,85
+05086,Gimialcón,2016,82
+05086,Gimialcón,2017,78
+05086,Gimialcón,2018,77
+05086,Gimialcón,2019,75
+05086,Gimialcón,2020,75
+05086,Gimialcón,2021,74
+05086,Gimialcón,2022,72
+05086,Gimialcón,2023,74
+05086,Gimialcón,2024,66
+05086,Gimialcón,2025,73
+05087,Gotarrendura,2010,174
+05087,Gotarrendura,2011,173
+05087,Gotarrendura,2012,163
+05087,Gotarrendura,2013,159
+05087,Gotarrendura,2014,170
+05087,Gotarrendura,2015,164
+05087,Gotarrendura,2016,162
+05087,Gotarrendura,2017,161
+05087,Gotarrendura,2018,161
+05087,Gotarrendura,2019,162
+05087,Gotarrendura,2020,170
+05087,Gotarrendura,2021,169
+05087,Gotarrendura,2022,174
+05087,Gotarrendura,2023,167
+05087,Gotarrendura,2024,167
+05087,Gotarrendura,2025,173
+05088,Grandes y San Martín,2010,36
+05088,Grandes y San Martín,2011,32
+05088,Grandes y San Martín,2012,30
+05088,Grandes y San Martín,2013,28
+05088,Grandes y San Martín,2014,31
+05088,Grandes y San Martín,2015,30
+05088,Grandes y San Martín,2016,28
+05088,Grandes y San Martín,2017,31
+05088,Grandes y San Martín,2018,31
+05088,Grandes y San Martín,2019,27
+05088,Grandes y San Martín,2020,25
+05088,Grandes y San Martín,2021,26
+05088,Grandes y San Martín,2022,33
+05088,Grandes y San Martín,2023,36
+05088,Grandes y San Martín,2024,32
+05088,Grandes y San Martín,2025,34
+05089,Guisando,2010,596
+05089,Guisando,2011,571
+05089,Guisando,2012,564
+05089,Guisando,2013,564
+05089,Guisando,2014,554
+05089,Guisando,2015,534
+05089,Guisando,2016,534
+05089,Guisando,2017,521
+05089,Guisando,2018,511
+05089,Guisando,2019,497
+05089,Guisando,2020,510
+05089,Guisando,2021,522
+05089,Guisando,2022,497
+05089,Guisando,2023,488
+05089,Guisando,2024,474
+05089,Guisando,2025,458
+05090,Gutierre-Muñoz,2010,94
+05090,Gutierre-Muñoz,2011,83
+05090,Gutierre-Muñoz,2012,81
+05090,Gutierre-Muñoz,2013,79
+05090,Gutierre-Muñoz,2014,85
+05090,Gutierre-Muñoz,2015,90
+05090,Gutierre-Muñoz,2016,83
+05090,Gutierre-Muñoz,2017,77
+05090,Gutierre-Muñoz,2018,78
+05090,Gutierre-Muñoz,2019,78
+05090,Gutierre-Muñoz,2020,75
+05090,Gutierre-Muñoz,2021,71
+05090,Gutierre-Muñoz,2022,63
+05090,Gutierre-Muñoz,2023,61
+05090,Gutierre-Muñoz,2024,64
+05090,Gutierre-Muñoz,2025,63
+05092,Hernansancho,2010,202
+05092,Hernansancho,2011,200
+05092,Hernansancho,2012,188
+05092,Hernansancho,2013,187
+05092,Hernansancho,2014,185
+05092,Hernansancho,2015,184
+05092,Hernansancho,2016,171
+05092,Hernansancho,2017,170
+05092,Hernansancho,2018,169
+05092,Hernansancho,2019,159
+05092,Hernansancho,2020,155
+05092,Hernansancho,2021,156
+05092,Hernansancho,2022,153
+05092,Hernansancho,2023,147
+05092,Hernansancho,2024,142
+05092,Hernansancho,2025,140
+05093,Herradón de Pinares,2010,549
+05093,Herradón de Pinares,2011,525
+05093,Herradón de Pinares,2012,532
+05093,Herradón de Pinares,2013,498
+05093,Herradón de Pinares,2014,548
+05093,Herradón de Pinares,2015,549
+05093,Herradón de Pinares,2016,524
+05093,Herradón de Pinares,2017,480
+05093,Herradón de Pinares,2018,405
+05093,Herradón de Pinares,2019,413
+05093,Herradón de Pinares,2020,419
+05093,Herradón de Pinares,2021,436
+05093,Herradón de Pinares,2022,501
+05093,Herradón de Pinares,2023,487
+05093,Herradón de Pinares,2024,495
+05093,Herradón de Pinares,2025,526
+05094,Herreros de Suso,2010,171
+05094,Herreros de Suso,2011,165
+05094,Herreros de Suso,2012,164
+05094,Herreros de Suso,2013,154
+05094,Herreros de Suso,2014,153
+05094,Herreros de Suso,2015,145
+05094,Herreros de Suso,2016,135
+05094,Herreros de Suso,2017,134
+05094,Herreros de Suso,2018,135
+05094,Herreros de Suso,2019,126
+05094,Herreros de Suso,2020,129
+05094,Herreros de Suso,2021,131
+05094,Herreros de Suso,2022,140
+05094,Herreros de Suso,2023,149
+05094,Herreros de Suso,2024,140
+05094,Herreros de Suso,2025,141
+05095,Higuera de las Dueñas,2010,329
+05095,Higuera de las Dueñas,2011,343
+05095,Higuera de las Dueñas,2012,336
+05095,Higuera de las Dueñas,2013,330
+05095,Higuera de las Dueñas,2014,306
+05095,Higuera de las Dueñas,2015,302
+05095,Higuera de las Dueñas,2016,297
+05095,Higuera de las Dueñas,2017,281
+05095,Higuera de las Dueñas,2018,267
+05095,Higuera de las Dueñas,2019,262
+05095,Higuera de las Dueñas,2020,260
+05095,Higuera de las Dueñas,2021,266
+05095,Higuera de las Dueñas,2022,270
+05095,Higuera de las Dueñas,2023,275
+05095,Higuera de las Dueñas,2024,270
+05095,Higuera de las Dueñas,2025,250
+05096,"Hija de Dios, La",2010,75
+05096,"Hija de Dios, La",2011,77
+05096,"Hija de Dios, La",2012,85
+05096,"Hija de Dios, La",2013,86
+05096,"Hija de Dios, La",2014,79
+05096,"Hija de Dios, La",2015,82
+05096,"Hija de Dios, La",2016,81
+05096,"Hija de Dios, La",2017,81
+05096,"Hija de Dios, La",2018,78
+05096,"Hija de Dios, La",2019,80
+05096,"Hija de Dios, La",2020,75
+05096,"Hija de Dios, La",2021,80
+05096,"Hija de Dios, La",2022,86
+05096,"Hija de Dios, La",2023,80
+05096,"Hija de Dios, La",2024,75
+05096,"Hija de Dios, La",2025,79
+05097,"Horcajada, La",2010,581
+05097,"Horcajada, La",2011,564
+05097,"Horcajada, La",2012,556
+05097,"Horcajada, La",2013,541
+05097,"Horcajada, La",2014,515
+05097,"Horcajada, La",2015,525
+05097,"Horcajada, La",2016,511
+05097,"Horcajada, La",2017,500
+05097,"Horcajada, La",2018,518
+05097,"Horcajada, La",2019,508
+05097,"Horcajada, La",2020,486
+05097,"Horcajada, La",2021,495
+05097,"Horcajada, La",2022,482
+05097,"Horcajada, La",2023,465
+05097,"Horcajada, La",2024,457
+05097,"Horcajada, La",2025,434
+05099,Horcajo de las Torres,2010,619
+05099,Horcajo de las Torres,2011,613
+05099,Horcajo de las Torres,2012,603
+05099,Horcajo de las Torres,2013,585
+05099,Horcajo de las Torres,2014,571
+05099,Horcajo de las Torres,2015,556
+05099,Horcajo de las Torres,2016,541
+05099,Horcajo de las Torres,2017,531
+05099,Horcajo de las Torres,2018,512
+05099,Horcajo de las Torres,2019,505
+05099,Horcajo de las Torres,2020,496
+05099,Horcajo de las Torres,2021,481
+05099,Horcajo de las Torres,2022,469
+05099,Horcajo de las Torres,2023,454
+05099,Horcajo de las Torres,2024,441
+05099,Horcajo de las Torres,2025,425
+05100,"Hornillo, El",2010,355
+05100,"Hornillo, El",2011,351
+05100,"Hornillo, El",2012,342
+05100,"Hornillo, El",2013,326
+05100,"Hornillo, El",2014,315
+05100,"Hornillo, El",2015,317
+05100,"Hornillo, El",2016,311
+05100,"Hornillo, El",2017,289
+05100,"Hornillo, El",2018,295
+05100,"Hornillo, El",2019,290
+05100,"Hornillo, El",2020,277
+05100,"Hornillo, El",2021,281
+05100,"Hornillo, El",2022,270
+05100,"Hornillo, El",2023,266
+05100,"Hornillo, El",2024,280
+05100,"Hornillo, El",2025,263
+05101,Hoyocasero,2010,332
+05101,Hoyocasero,2011,344
+05101,Hoyocasero,2012,327
+05101,Hoyocasero,2013,292
+05101,Hoyocasero,2014,283
+05101,Hoyocasero,2015,369
+05101,Hoyocasero,2016,310
+05101,Hoyocasero,2017,303
+05101,Hoyocasero,2018,290
+05101,Hoyocasero,2019,293
+05101,Hoyocasero,2020,281
+05101,Hoyocasero,2021,278
+05101,Hoyocasero,2022,276
+05101,Hoyocasero,2023,328
+05101,Hoyocasero,2024,311
+05101,Hoyocasero,2025,294
+05102,"Hoyo de Pinares, El",2010,2326
+05102,"Hoyo de Pinares, El",2011,2422
+05102,"Hoyo de Pinares, El",2012,2449
+05102,"Hoyo de Pinares, El",2013,2418
+05102,"Hoyo de Pinares, El",2014,2339
+05102,"Hoyo de Pinares, El",2015,2308
+05102,"Hoyo de Pinares, El",2016,2267
+05102,"Hoyo de Pinares, El",2017,2216
+05102,"Hoyo de Pinares, El",2018,2164
+05102,"Hoyo de Pinares, El",2019,2131
+05102,"Hoyo de Pinares, El",2020,2129
+05102,"Hoyo de Pinares, El",2021,2163
+05102,"Hoyo de Pinares, El",2022,2169
+05102,"Hoyo de Pinares, El",2023,2153
+05102,"Hoyo de Pinares, El",2024,2183
+05102,"Hoyo de Pinares, El",2025,2179
+05103,Hoyorredondo,2010,87
+05103,Hoyorredondo,2011,87
+05103,Hoyorredondo,2012,83
+05103,Hoyorredondo,2013,79
+05103,Hoyorredondo,2014,78
+05103,Hoyorredondo,2015,77
+05103,Hoyorredondo,2016,75
+05103,Hoyorredondo,2017,71
+05103,Hoyorredondo,2018,67
+05103,Hoyorredondo,2019,63
+05103,Hoyorredondo,2020,61
+05103,Hoyorredondo,2021,60
+05103,Hoyorredondo,2022,58
+05103,Hoyorredondo,2023,60
+05103,Hoyorredondo,2024,59
+05103,Hoyorredondo,2025,57
+05104,Hoyos del Collado,2010,37
+05104,Hoyos del Collado,2011,37
+05104,Hoyos del Collado,2012,35
+05104,Hoyos del Collado,2013,34
+05104,Hoyos del Collado,2014,33
+05104,Hoyos del Collado,2015,33
+05104,Hoyos del Collado,2016,37
+05104,Hoyos del Collado,2017,36
+05104,Hoyos del Collado,2018,34
+05104,Hoyos del Collado,2019,33
+05104,Hoyos del Collado,2020,33
+05104,Hoyos del Collado,2021,31
+05104,Hoyos del Collado,2022,29
+05104,Hoyos del Collado,2023,29
+05104,Hoyos del Collado,2024,30
+05104,Hoyos del Collado,2025,28
+05105,Hoyos del Espino,2010,452
+05105,Hoyos del Espino,2011,444
+05105,Hoyos del Espino,2012,443
+05105,Hoyos del Espino,2013,397
+05105,Hoyos del Espino,2014,389
+05105,Hoyos del Espino,2015,364
+05105,Hoyos del Espino,2016,391
+05105,Hoyos del Espino,2017,380
+05105,Hoyos del Espino,2018,363
+05105,Hoyos del Espino,2019,383
+05105,Hoyos del Espino,2020,368
+05105,Hoyos del Espino,2021,371
+05105,Hoyos del Espino,2022,364
+05105,Hoyos del Espino,2023,345
+05105,Hoyos del Espino,2024,344
+05105,Hoyos del Espino,2025,350
+05106,Hoyos de Miguel Muñoz,2010,40
+05106,Hoyos de Miguel Muñoz,2011,43
+05106,Hoyos de Miguel Muñoz,2012,43
+05106,Hoyos de Miguel Muñoz,2013,39
+05106,Hoyos de Miguel Muñoz,2014,36
+05106,Hoyos de Miguel Muñoz,2015,35
+05106,Hoyos de Miguel Muñoz,2016,34
+05106,Hoyos de Miguel Muñoz,2017,31
+05106,Hoyos de Miguel Muñoz,2018,29
+05106,Hoyos de Miguel Muñoz,2019,28
+05106,Hoyos de Miguel Muñoz,2020,27
+05106,Hoyos de Miguel Muñoz,2021,26
+05106,Hoyos de Miguel Muñoz,2022,25
+05106,Hoyos de Miguel Muñoz,2023,27
+05106,Hoyos de Miguel Muñoz,2024,27
+05106,Hoyos de Miguel Muñoz,2025,24
+05107,Hurtumpascual,2010,79
+05107,Hurtumpascual,2011,76
+05107,Hurtumpascual,2012,73
+05107,Hurtumpascual,2013,66
+05107,Hurtumpascual,2014,67
+05107,Hurtumpascual,2015,62
+05107,Hurtumpascual,2016,58
+05107,Hurtumpascual,2017,57
+05107,Hurtumpascual,2018,54
+05107,Hurtumpascual,2019,51
+05107,Hurtumpascual,2020,48
+05107,Hurtumpascual,2021,45
+05107,Hurtumpascual,2022,45
+05107,Hurtumpascual,2023,43
+05107,Hurtumpascual,2024,42
+05107,Hurtumpascual,2025,41
+05108,Junciana,2010,76
+05108,Junciana,2011,65
+05108,Junciana,2012,65
+05108,Junciana,2013,58
+05108,Junciana,2014,55
+05108,Junciana,2015,53
+05108,Junciana,2016,49
+05108,Junciana,2017,42
+05108,Junciana,2018,40
+05108,Junciana,2019,38
+05108,Junciana,2020,35
+05108,Junciana,2021,40
+05108,Junciana,2022,39
+05108,Junciana,2023,43
+05108,Junciana,2024,40
+05108,Junciana,2025,40
+05109,Langa,2010,539
+05109,Langa,2011,527
+05109,Langa,2012,520
+05109,Langa,2013,531
+05109,Langa,2014,526
+05109,Langa,2015,520
+05109,Langa,2016,505
+05109,Langa,2017,495
+05109,Langa,2018,487
+05109,Langa,2019,478
+05109,Langa,2020,480
+05109,Langa,2021,467
+05109,Langa,2022,456
+05109,Langa,2023,440
+05109,Langa,2024,450
+05109,Langa,2025,441
+05110,Lanzahíta,2010,946
+05110,Lanzahíta,2011,959
+05110,Lanzahíta,2012,938
+05110,Lanzahíta,2013,938
+05110,Lanzahíta,2014,904
+05110,Lanzahíta,2015,905
+05110,Lanzahíta,2016,885
+05110,Lanzahíta,2017,860
+05110,Lanzahíta,2018,844
+05110,Lanzahíta,2019,828
+05110,Lanzahíta,2020,811
+05110,Lanzahíta,2021,815
+05110,Lanzahíta,2022,819
+05110,Lanzahíta,2023,799
+05110,Lanzahíta,2024,788
+05110,Lanzahíta,2025,771
+05112,"Losar del Barco, El",2010,131
+05112,"Losar del Barco, El",2011,128
+05112,"Losar del Barco, El",2012,133
+05112,"Losar del Barco, El",2013,134
+05112,"Losar del Barco, El",2014,114
+05112,"Losar del Barco, El",2015,109
+05112,"Losar del Barco, El",2016,109
+05112,"Losar del Barco, El",2017,108
+05112,"Losar del Barco, El",2018,110
+05112,"Losar del Barco, El",2019,105
+05112,"Losar del Barco, El",2020,107
+05112,"Losar del Barco, El",2021,109
+05112,"Losar del Barco, El",2022,101
+05112,"Losar del Barco, El",2023,116
+05112,"Losar del Barco, El",2024,103
+05112,"Losar del Barco, El",2025,99
+05113,"Llanos de Tormes, Los",2010,88
+05113,"Llanos de Tormes, Los",2011,83
+05113,"Llanos de Tormes, Los",2012,92
+05113,"Llanos de Tormes, Los",2013,93
+05113,"Llanos de Tormes, Los",2014,89
+05113,"Llanos de Tormes, Los",2015,82
+05113,"Llanos de Tormes, Los",2016,72
+05113,"Llanos de Tormes, Los",2017,70
+05113,"Llanos de Tormes, Los",2018,64
+05113,"Llanos de Tormes, Los",2019,60
+05113,"Llanos de Tormes, Los",2020,60
+05113,"Llanos de Tormes, Los",2021,58
+05113,"Llanos de Tormes, Los",2022,62
+05113,"Llanos de Tormes, Los",2023,65
+05113,"Llanos de Tormes, Los",2024,63
+05113,"Llanos de Tormes, Los",2025,57
+05114,Madrigal de las Altas Torres,2010,1680
+05114,Madrigal de las Altas Torres,2011,1659
+05114,Madrigal de las Altas Torres,2012,1621
+05114,Madrigal de las Altas Torres,2013,1573
+05114,Madrigal de las Altas Torres,2014,1544
+05114,Madrigal de las Altas Torres,2015,1524
+05114,Madrigal de las Altas Torres,2016,1503
+05114,Madrigal de las Altas Torres,2017,1464
+05114,Madrigal de las Altas Torres,2018,1440
+05114,Madrigal de las Altas Torres,2019,1415
+05114,Madrigal de las Altas Torres,2020,1399
+05114,Madrigal de las Altas Torres,2021,1380
+05114,Madrigal de las Altas Torres,2022,1350
+05114,Madrigal de las Altas Torres,2023,1338
+05114,Madrigal de las Altas Torres,2024,1299
+05114,Madrigal de las Altas Torres,2025,1281
+05115,Maello,2010,714
+05115,Maello,2011,714
+05115,Maello,2012,734
+05115,Maello,2013,715
+05115,Maello,2014,689
+05115,Maello,2015,647
+05115,Maello,2016,627
+05115,Maello,2017,600
+05115,Maello,2018,596
+05115,Maello,2019,594
+05115,Maello,2020,590
+05115,Maello,2021,636
+05115,Maello,2022,669
+05115,Maello,2023,705
+05115,Maello,2024,700
+05115,Maello,2025,713
+05116,Malpartida de Corneja,2010,142
+05116,Malpartida de Corneja,2011,138
+05116,Malpartida de Corneja,2012,138
+05116,Malpartida de Corneja,2013,132
+05116,Malpartida de Corneja,2014,127
+05116,Malpartida de Corneja,2015,123
+05116,Malpartida de Corneja,2016,113
+05116,Malpartida de Corneja,2017,107
+05116,Malpartida de Corneja,2018,102
+05116,Malpartida de Corneja,2019,99
+05116,Malpartida de Corneja,2020,96
+05116,Malpartida de Corneja,2021,90
+05116,Malpartida de Corneja,2022,101
+05116,Malpartida de Corneja,2023,99
+05116,Malpartida de Corneja,2024,91
+05116,Malpartida de Corneja,2025,89
+05117,Mamblas,2010,228
+05117,Mamblas,2011,228
+05117,Mamblas,2012,229
+05117,Mamblas,2013,224
+05117,Mamblas,2014,225
+05117,Mamblas,2015,220
+05117,Mamblas,2016,215
+05117,Mamblas,2017,210
+05117,Mamblas,2018,208
+05117,Mamblas,2019,204
+05117,Mamblas,2020,200
+05117,Mamblas,2021,202
+05117,Mamblas,2022,198
+05117,Mamblas,2023,197
+05117,Mamblas,2024,196
+05117,Mamblas,2025,191
+05118,Mancera de Arriba,2010,100
+05118,Mancera de Arriba,2011,102
+05118,Mancera de Arriba,2012,97
+05118,Mancera de Arriba,2013,98
+05118,Mancera de Arriba,2014,99
+05118,Mancera de Arriba,2015,88
+05118,Mancera de Arriba,2016,87
+05118,Mancera de Arriba,2017,78
+05118,Mancera de Arriba,2018,74
+05118,Mancera de Arriba,2019,74
+05118,Mancera de Arriba,2020,69
+05118,Mancera de Arriba,2021,72
+05118,Mancera de Arriba,2022,70
+05118,Mancera de Arriba,2023,71
+05118,Mancera de Arriba,2024,70
+05118,Mancera de Arriba,2025,66
+05119,Manjabálago y Ortigosa de Rioalmar,2010,43
+05119,Manjabálago y Ortigosa de Rioalmar,2011,43
+05119,Manjabálago y Ortigosa de Rioalmar,2012,40
+05119,Manjabálago y Ortigosa de Rioalmar,2013,37
+05119,Manjabálago y Ortigosa de Rioalmar,2014,36
+05119,Manjabálago y Ortigosa de Rioalmar,2015,34
+05119,Manjabálago y Ortigosa de Rioalmar,2016,32
+05119,Manjabálago y Ortigosa de Rioalmar,2017,28
+05119,Manjabálago y Ortigosa de Rioalmar,2018,27
+05119,Manjabálago y Ortigosa de Rioalmar,2019,24
+05119,Manjabálago y Ortigosa de Rioalmar,2020,24
+05119,Manjabálago y Ortigosa de Rioalmar,2021,21
+05119,Manjabálago y Ortigosa de Rioalmar,2022,20
+05119,Manjabálago y Ortigosa de Rioalmar,2023,36
+05119,Manjabálago y Ortigosa de Rioalmar,2024,26
+05119,Manjabálago y Ortigosa de Rioalmar,2025,22
+05120,Marlín,2010,39
+05120,Marlín,2011,38
+05120,Marlín,2012,36
+05120,Marlín,2013,35
+05120,Marlín,2014,39
+05120,Marlín,2015,37
+05120,Marlín,2016,39
+05120,Marlín,2017,33
+05120,Marlín,2018,31
+05120,Marlín,2019,30
+05120,Marlín,2020,32
+05120,Marlín,2021,32
+05120,Marlín,2022,29
+05120,Marlín,2023,34
+05120,Marlín,2024,31
+05120,Marlín,2025,29
+05121,Martiherrero,2010,297
+05121,Martiherrero,2011,296
+05121,Martiherrero,2012,300
+05121,Martiherrero,2013,301
+05121,Martiherrero,2014,304
+05121,Martiherrero,2015,307
+05121,Martiherrero,2016,306
+05121,Martiherrero,2017,307
+05121,Martiherrero,2018,317
+05121,Martiherrero,2019,312
+05121,Martiherrero,2020,314
+05121,Martiherrero,2021,336
+05121,Martiherrero,2022,338
+05121,Martiherrero,2023,356
+05121,Martiherrero,2024,361
+05121,Martiherrero,2025,372
+05122,Martínez,2010,162
+05122,Martínez,2011,156
+05122,Martínez,2012,156
+05122,Martínez,2013,147
+05122,Martínez,2014,143
+05122,Martínez,2015,139
+05122,Martínez,2016,132
+05122,Martínez,2017,129
+05122,Martínez,2018,122
+05122,Martínez,2019,116
+05122,Martínez,2020,113
+05122,Martínez,2021,111
+05122,Martínez,2022,117
+05122,Martínez,2023,114
+05122,Martínez,2024,108
+05122,Martínez,2025,109
+05123,Mediana de Voltoya,2010,109
+05123,Mediana de Voltoya,2011,103
+05123,Mediana de Voltoya,2012,101
+05123,Mediana de Voltoya,2013,105
+05123,Mediana de Voltoya,2014,100
+05123,Mediana de Voltoya,2015,106
+05123,Mediana de Voltoya,2016,106
+05123,Mediana de Voltoya,2017,103
+05123,Mediana de Voltoya,2018,105
+05123,Mediana de Voltoya,2019,112
+05123,Mediana de Voltoya,2020,114
+05123,Mediana de Voltoya,2021,119
+05123,Mediana de Voltoya,2022,116
+05123,Mediana de Voltoya,2023,117
+05123,Mediana de Voltoya,2024,117
+05123,Mediana de Voltoya,2025,117
+05124,Medinilla,2010,144
+05124,Medinilla,2011,138
+05124,Medinilla,2012,133
+05124,Medinilla,2013,122
+05124,Medinilla,2014,117
+05124,Medinilla,2015,112
+05124,Medinilla,2016,106
+05124,Medinilla,2017,102
+05124,Medinilla,2018,99
+05124,Medinilla,2019,95
+05124,Medinilla,2020,91
+05124,Medinilla,2021,104
+05124,Medinilla,2022,89
+05124,Medinilla,2023,78
+05124,Medinilla,2024,77
+05124,Medinilla,2025,79
+05125,Mengamuñoz,2010,66
+05125,Mengamuñoz,2011,67
+05125,Mengamuñoz,2012,67
+05125,Mengamuñoz,2013,64
+05125,Mengamuñoz,2014,63
+05125,Mengamuñoz,2015,63
+05125,Mengamuñoz,2016,63
+05125,Mengamuñoz,2017,63
+05125,Mengamuñoz,2018,61
+05125,Mengamuñoz,2019,59
+05125,Mengamuñoz,2020,61
+05125,Mengamuñoz,2021,59
+05125,Mengamuñoz,2022,61
+05125,Mengamuñoz,2023,56
+05125,Mengamuñoz,2024,54
+05125,Mengamuñoz,2025,60
+05126,Mesegar de Corneja,2010,78
+05126,Mesegar de Corneja,2011,80
+05126,Mesegar de Corneja,2012,77
+05126,Mesegar de Corneja,2013,78
+05126,Mesegar de Corneja,2014,77
+05126,Mesegar de Corneja,2015,75
+05126,Mesegar de Corneja,2016,70
+05126,Mesegar de Corneja,2017,64
+05126,Mesegar de Corneja,2018,60
+05126,Mesegar de Corneja,2019,62
+05126,Mesegar de Corneja,2020,57
+05126,Mesegar de Corneja,2021,57
+05126,Mesegar de Corneja,2022,57
+05126,Mesegar de Corneja,2023,76
+05126,Mesegar de Corneja,2024,66
+05126,Mesegar de Corneja,2025,62
+05127,Mijares,2010,818
+05127,Mijares,2011,861
+05127,Mijares,2012,828
+05127,Mijares,2013,783
+05127,Mijares,2014,760
+05127,Mijares,2015,767
+05127,Mijares,2016,755
+05127,Mijares,2017,736
+05127,Mijares,2018,704
+05127,Mijares,2019,701
+05127,Mijares,2020,694
+05127,Mijares,2021,743
+05127,Mijares,2022,726
+05127,Mijares,2023,730
+05127,Mijares,2024,731
+05127,Mijares,2025,718
+05128,Mingorría,2010,437
+05128,Mingorría,2011,420
+05128,Mingorría,2012,410
+05128,Mingorría,2013,414
+05128,Mingorría,2014,411
+05128,Mingorría,2015,407
+05128,Mingorría,2016,400
+05128,Mingorría,2017,394
+05128,Mingorría,2018,395
+05128,Mingorría,2019,387
+05128,Mingorría,2020,373
+05128,Mingorría,2021,377
+05128,Mingorría,2022,385
+05128,Mingorría,2023,389
+05128,Mingorría,2024,410
+05128,Mingorría,2025,422
+05129,"Mirón, El",2010,166
+05129,"Mirón, El",2011,162
+05129,"Mirón, El",2012,152
+05129,"Mirón, El",2013,148
+05129,"Mirón, El",2014,145
+05129,"Mirón, El",2015,134
+05129,"Mirón, El",2016,128
+05129,"Mirón, El",2017,127
+05129,"Mirón, El",2018,124
+05129,"Mirón, El",2019,122
+05129,"Mirón, El",2020,118
+05129,"Mirón, El",2021,114
+05129,"Mirón, El",2022,109
+05129,"Mirón, El",2023,98
+05129,"Mirón, El",2024,98
+05129,"Mirón, El",2025,93
+05130,Mironcillo,2010,112
+05130,Mironcillo,2011,109
+05130,Mironcillo,2012,104
+05130,Mironcillo,2013,101
+05130,Mironcillo,2014,103
+05130,Mironcillo,2015,101
+05130,Mironcillo,2016,97
+05130,Mironcillo,2017,93
+05130,Mironcillo,2018,95
+05130,Mironcillo,2019,102
+05130,Mironcillo,2020,106
+05130,Mironcillo,2021,105
+05130,Mironcillo,2022,112
+05130,Mironcillo,2023,109
+05130,Mironcillo,2024,112
+05130,Mironcillo,2025,110
+05131,Mirueña de los Infanzones,2010,125
+05131,Mirueña de los Infanzones,2011,126
+05131,Mirueña de los Infanzones,2012,122
+05131,Mirueña de los Infanzones,2013,106
+05131,Mirueña de los Infanzones,2014,99
+05131,Mirueña de los Infanzones,2015,98
+05131,Mirueña de los Infanzones,2016,100
+05131,Mirueña de los Infanzones,2017,98
+05131,Mirueña de los Infanzones,2018,92
+05131,Mirueña de los Infanzones,2019,95
+05131,Mirueña de los Infanzones,2020,94
+05131,Mirueña de los Infanzones,2021,84
+05131,Mirueña de los Infanzones,2022,90
+05131,Mirueña de los Infanzones,2023,88
+05131,Mirueña de los Infanzones,2024,95
+05131,Mirueña de los Infanzones,2025,86
+05132,Mombeltrán,2010,1161
+05132,Mombeltrán,2011,1228
+05132,Mombeltrán,2012,1165
+05132,Mombeltrán,2013,1152
+05132,Mombeltrán,2014,1152
+05132,Mombeltrán,2015,1171
+05132,Mombeltrán,2016,1111
+05132,Mombeltrán,2017,1070
+05132,Mombeltrán,2018,1006
+05132,Mombeltrán,2019,991
+05132,Mombeltrán,2020,942
+05132,Mombeltrán,2021,934
+05132,Mombeltrán,2022,933
+05132,Mombeltrán,2023,917
+05132,Mombeltrán,2024,916
+05132,Mombeltrán,2025,922
+05133,Monsalupe,2010,58
+05133,Monsalupe,2011,53
+05133,Monsalupe,2012,60
+05133,Monsalupe,2013,61
+05133,Monsalupe,2014,65
+05133,Monsalupe,2015,72
+05133,Monsalupe,2016,73
+05133,Monsalupe,2017,71
+05133,Monsalupe,2018,73
+05133,Monsalupe,2019,71
+05133,Monsalupe,2020,62
+05133,Monsalupe,2021,60
+05133,Monsalupe,2022,60
+05133,Monsalupe,2023,59
+05133,Monsalupe,2024,59
+05133,Monsalupe,2025,64
+05134,Moraleja de Matacabras,2010,50
+05134,Moraleja de Matacabras,2011,51
+05134,Moraleja de Matacabras,2012,55
+05134,Moraleja de Matacabras,2013,53
+05134,Moraleja de Matacabras,2014,46
+05134,Moraleja de Matacabras,2015,47
+05134,Moraleja de Matacabras,2016,52
+05134,Moraleja de Matacabras,2017,51
+05134,Moraleja de Matacabras,2018,50
+05134,Moraleja de Matacabras,2019,52
+05134,Moraleja de Matacabras,2020,49
+05134,Moraleja de Matacabras,2021,52
+05134,Moraleja de Matacabras,2022,57
+05134,Moraleja de Matacabras,2023,53
+05134,Moraleja de Matacabras,2024,53
+05134,Moraleja de Matacabras,2025,55
+05135,Muñana,2010,511
+05135,Muñana,2011,497
+05135,Muñana,2012,489
+05135,Muñana,2013,429
+05135,Muñana,2014,456
+05135,Muñana,2015,435
+05135,Muñana,2016,426
+05135,Muñana,2017,408
+05135,Muñana,2018,394
+05135,Muñana,2019,375
+05135,Muñana,2020,371
+05135,Muñana,2021,342
+05135,Muñana,2022,463
+05135,Muñana,2023,483
+05135,Muñana,2024,502
+05135,Muñana,2025,499
+05136,Muñico,2010,123
+05136,Muñico,2011,121
+05136,Muñico,2012,117
+05136,Muñico,2013,113
+05136,Muñico,2014,103
+05136,Muñico,2015,111
+05136,Muñico,2016,112
+05136,Muñico,2017,107
+05136,Muñico,2018,94
+05136,Muñico,2019,89
+05136,Muñico,2020,86
+05136,Muñico,2021,80
+05136,Muñico,2022,79
+05136,Muñico,2023,78
+05136,Muñico,2024,80
+05136,Muñico,2025,77
+05138,Muñogalindo,2010,400
+05138,Muñogalindo,2011,387
+05138,Muñogalindo,2012,401
+05138,Muñogalindo,2013,412
+05138,Muñogalindo,2014,385
+05138,Muñogalindo,2015,374
+05138,Muñogalindo,2016,369
+05138,Muñogalindo,2017,343
+05138,Muñogalindo,2018,334
+05138,Muñogalindo,2019,326
+05138,Muñogalindo,2020,326
+05138,Muñogalindo,2021,325
+05138,Muñogalindo,2022,309
+05138,Muñogalindo,2023,301
+05138,Muñogalindo,2024,300
+05138,Muñogalindo,2025,299
+05139,Muñogrande,2010,77
+05139,Muñogrande,2011,78
+05139,Muñogrande,2012,81
+05139,Muñogrande,2013,68
+05139,Muñogrande,2014,64
+05139,Muñogrande,2015,63
+05139,Muñogrande,2016,69
+05139,Muñogrande,2017,62
+05139,Muñogrande,2018,67
+05139,Muñogrande,2019,66
+05139,Muñogrande,2020,70
+05139,Muñogrande,2021,71
+05139,Muñogrande,2022,73
+05139,Muñogrande,2023,71
+05139,Muñogrande,2024,74
+05139,Muñogrande,2025,76
+05140,Muñomer del Peco,2010,147
+05140,Muñomer del Peco,2011,143
+05140,Muñomer del Peco,2012,139
+05140,Muñomer del Peco,2013,134
+05140,Muñomer del Peco,2014,134
+05140,Muñomer del Peco,2015,131
+05140,Muñomer del Peco,2016,128
+05140,Muñomer del Peco,2017,129
+05140,Muñomer del Peco,2018,128
+05140,Muñomer del Peco,2019,118
+05140,Muñomer del Peco,2020,109
+05140,Muñomer del Peco,2021,108
+05140,Muñomer del Peco,2022,109
+05140,Muñomer del Peco,2023,112
+05140,Muñomer del Peco,2024,111
+05140,Muñomer del Peco,2025,113
+05141,Muñopepe,2010,101
+05141,Muñopepe,2011,102
+05141,Muñopepe,2012,106
+05141,Muñopepe,2013,104
+05141,Muñopepe,2014,116
+05141,Muñopepe,2015,112
+05141,Muñopepe,2016,110
+05141,Muñopepe,2017,106
+05141,Muñopepe,2018,103
+05141,Muñopepe,2019,100
+05141,Muñopepe,2020,101
+05141,Muñopepe,2021,99
+05141,Muñopepe,2022,102
+05141,Muñopepe,2023,103
+05141,Muñopepe,2024,104
+05141,Muñopepe,2025,95
+05142,Muñosancho,2010,121
+05142,Muñosancho,2011,124
+05142,Muñosancho,2012,122
+05142,Muñosancho,2013,118
+05142,Muñosancho,2014,110
+05142,Muñosancho,2015,104
+05142,Muñosancho,2016,103
+05142,Muñosancho,2017,102
+05142,Muñosancho,2018,96
+05142,Muñosancho,2019,92
+05142,Muñosancho,2020,91
+05142,Muñosancho,2021,91
+05142,Muñosancho,2022,89
+05142,Muñosancho,2023,88
+05142,Muñosancho,2024,88
+05142,Muñosancho,2025,87
+05143,Muñotello,2010,89
+05143,Muñotello,2011,79
+05143,Muñotello,2012,76
+05143,Muñotello,2013,65
+05143,Muñotello,2014,61
+05143,Muñotello,2015,64
+05143,Muñotello,2016,62
+05143,Muñotello,2017,63
+05143,Muñotello,2018,62
+05143,Muñotello,2019,62
+05143,Muñotello,2020,58
+05143,Muñotello,2021,66
+05143,Muñotello,2022,56
+05143,Muñotello,2023,51
+05143,Muñotello,2024,49
+05143,Muñotello,2025,50
+05144,Narrillos del Álamo,2010,101
+05144,Narrillos del Álamo,2011,96
+05144,Narrillos del Álamo,2012,91
+05144,Narrillos del Álamo,2013,93
+05144,Narrillos del Álamo,2014,92
+05144,Narrillos del Álamo,2015,85
+05144,Narrillos del Álamo,2016,83
+05144,Narrillos del Álamo,2017,78
+05144,Narrillos del Álamo,2018,77
+05144,Narrillos del Álamo,2019,72
+05144,Narrillos del Álamo,2020,72
+05144,Narrillos del Álamo,2021,71
+05144,Narrillos del Álamo,2022,63
+05144,Narrillos del Álamo,2023,60
+05144,Narrillos del Álamo,2024,59
+05144,Narrillos del Álamo,2025,56
+05145,Narrillos del Rebollar,2010,51
+05145,Narrillos del Rebollar,2011,62
+05145,Narrillos del Rebollar,2012,60
+05145,Narrillos del Rebollar,2013,53
+05145,Narrillos del Rebollar,2014,51
+05145,Narrillos del Rebollar,2015,56
+05145,Narrillos del Rebollar,2016,52
+05145,Narrillos del Rebollar,2017,53
+05145,Narrillos del Rebollar,2018,50
+05145,Narrillos del Rebollar,2019,48
+05145,Narrillos del Rebollar,2020,43
+05145,Narrillos del Rebollar,2021,38
+05145,Narrillos del Rebollar,2022,40
+05145,Narrillos del Rebollar,2023,37
+05145,Narrillos del Rebollar,2024,34
+05145,Narrillos del Rebollar,2025,34
+05147,Narros del Castillo,2010,181
+05147,Narros del Castillo,2011,182
+05147,Narros del Castillo,2012,187
+05147,Narros del Castillo,2013,186
+05147,Narros del Castillo,2014,188
+05147,Narros del Castillo,2015,180
+05147,Narros del Castillo,2016,171
+05147,Narros del Castillo,2017,166
+05147,Narros del Castillo,2018,161
+05147,Narros del Castillo,2019,155
+05147,Narros del Castillo,2020,151
+05147,Narros del Castillo,2021,159
+05147,Narros del Castillo,2022,153
+05147,Narros del Castillo,2023,148
+05147,Narros del Castillo,2024,152
+05147,Narros del Castillo,2025,151
+05148,Narros del Puerto,2010,41
+05148,Narros del Puerto,2011,44
+05148,Narros del Puerto,2012,38
+05148,Narros del Puerto,2013,31
+05148,Narros del Puerto,2014,27
+05148,Narros del Puerto,2015,27
+05148,Narros del Puerto,2016,26
+05148,Narros del Puerto,2017,23
+05148,Narros del Puerto,2018,22
+05148,Narros del Puerto,2019,24
+05148,Narros del Puerto,2020,23
+05148,Narros del Puerto,2021,29
+05148,Narros del Puerto,2022,31
+05148,Narros del Puerto,2023,28
+05148,Narros del Puerto,2024,28
+05148,Narros del Puerto,2025,26
+05149,Narros de Saldueña,2010,138
+05149,Narros de Saldueña,2011,137
+05149,Narros de Saldueña,2012,130
+05149,Narros de Saldueña,2013,123
+05149,Narros de Saldueña,2014,116
+05149,Narros de Saldueña,2015,110
+05149,Narros de Saldueña,2016,104
+05149,Narros de Saldueña,2017,107
+05149,Narros de Saldueña,2018,101
+05149,Narros de Saldueña,2019,103
+05149,Narros de Saldueña,2020,106
+05149,Narros de Saldueña,2021,106
+05149,Narros de Saldueña,2022,106
+05149,Narros de Saldueña,2023,111
+05149,Narros de Saldueña,2024,106
+05149,Narros de Saldueña,2025,102
+05151,Navacepedilla de Corneja,2010,106
+05151,Navacepedilla de Corneja,2011,115
+05151,Navacepedilla de Corneja,2012,116
+05151,Navacepedilla de Corneja,2013,114
+05151,Navacepedilla de Corneja,2014,114
+05151,Navacepedilla de Corneja,2015,109
+05151,Navacepedilla de Corneja,2016,104
+05151,Navacepedilla de Corneja,2017,98
+05151,Navacepedilla de Corneja,2018,98
+05151,Navacepedilla de Corneja,2019,92
+05151,Navacepedilla de Corneja,2020,94
+05151,Navacepedilla de Corneja,2021,91
+05151,Navacepedilla de Corneja,2022,91
+05151,Navacepedilla de Corneja,2023,94
+05151,Navacepedilla de Corneja,2024,100
+05151,Navacepedilla de Corneja,2025,99
+05152,Nava de Arévalo,2010,870
+05152,Nava de Arévalo,2011,868
+05152,Nava de Arévalo,2012,857
+05152,Nava de Arévalo,2013,830
+05152,Nava de Arévalo,2014,819
+05152,Nava de Arévalo,2015,801
+05152,Nava de Arévalo,2016,775
+05152,Nava de Arévalo,2017,761
+05152,Nava de Arévalo,2018,753
+05152,Nava de Arévalo,2019,735
+05152,Nava de Arévalo,2020,718
+05152,Nava de Arévalo,2021,714
+05152,Nava de Arévalo,2022,695
+05152,Nava de Arévalo,2023,677
+05152,Nava de Arévalo,2024,663
+05152,Nava de Arévalo,2025,647
+05153,Nava del Barco,2010,121
+05153,Nava del Barco,2011,117
+05153,Nava del Barco,2012,110
+05153,Nava del Barco,2013,105
+05153,Nava del Barco,2014,102
+05153,Nava del Barco,2015,108
+05153,Nava del Barco,2016,105
+05153,Nava del Barco,2017,97
+05153,Nava del Barco,2018,93
+05153,Nava del Barco,2019,84
+05153,Nava del Barco,2020,79
+05153,Nava del Barco,2021,79
+05153,Nava del Barco,2022,87
+05153,Nava del Barco,2023,85
+05153,Nava del Barco,2024,83
+05153,Nava del Barco,2025,81
+05154,Navadijos,2010,57
+05154,Navadijos,2011,56
+05154,Navadijos,2012,46
+05154,Navadijos,2013,44
+05154,Navadijos,2014,40
+05154,Navadijos,2015,38
+05154,Navadijos,2016,41
+05154,Navadijos,2017,38
+05154,Navadijos,2018,34
+05154,Navadijos,2019,37
+05154,Navadijos,2020,31
+05154,Navadijos,2021,32
+05154,Navadijos,2022,37
+05154,Navadijos,2023,39
+05154,Navadijos,2024,29
+05154,Navadijos,2025,29
+05155,Navaescurial,2010,59
+05155,Navaescurial,2011,64
+05155,Navaescurial,2012,60
+05155,Navaescurial,2013,58
+05155,Navaescurial,2014,54
+05155,Navaescurial,2015,60
+05155,Navaescurial,2016,57
+05155,Navaescurial,2017,55
+05155,Navaescurial,2018,46
+05155,Navaescurial,2019,51
+05155,Navaescurial,2020,45
+05155,Navaescurial,2021,46
+05155,Navaescurial,2022,44
+05155,Navaescurial,2023,52
+05155,Navaescurial,2024,53
+05155,Navaescurial,2025,54
+05156,Navahondilla,2010,325
+05156,Navahondilla,2011,351
+05156,Navahondilla,2012,342
+05156,Navahondilla,2013,340
+05156,Navahondilla,2014,327
+05156,Navahondilla,2015,335
+05156,Navahondilla,2016,324
+05156,Navahondilla,2017,320
+05156,Navahondilla,2018,310
+05156,Navahondilla,2019,304
+05156,Navahondilla,2020,321
+05156,Navahondilla,2021,358
+05156,Navahondilla,2022,366
+05156,Navahondilla,2023,358
+05156,Navahondilla,2024,353
+05156,Navahondilla,2025,359
+05157,Navalacruz,2010,272
+05157,Navalacruz,2011,288
+05157,Navalacruz,2012,279
+05157,Navalacruz,2013,261
+05157,Navalacruz,2014,259
+05157,Navalacruz,2015,259
+05157,Navalacruz,2016,251
+05157,Navalacruz,2017,243
+05157,Navalacruz,2018,247
+05157,Navalacruz,2019,247
+05157,Navalacruz,2020,226
+05157,Navalacruz,2021,221
+05157,Navalacruz,2022,215
+05157,Navalacruz,2023,218
+05157,Navalacruz,2024,204
+05157,Navalacruz,2025,192
+05158,Navalmoral,2010,438
+05158,Navalmoral,2011,428
+05158,Navalmoral,2012,417
+05158,Navalmoral,2013,364
+05158,Navalmoral,2014,390
+05158,Navalmoral,2015,353
+05158,Navalmoral,2016,355
+05158,Navalmoral,2017,340
+05158,Navalmoral,2018,336
+05158,Navalmoral,2019,326
+05158,Navalmoral,2020,338
+05158,Navalmoral,2021,340
+05158,Navalmoral,2022,356
+05158,Navalmoral,2023,364
+05158,Navalmoral,2024,412
+05158,Navalmoral,2025,445
+05159,Navalonguilla,2010,316
+05159,Navalonguilla,2011,300
+05159,Navalonguilla,2012,289
+05159,Navalonguilla,2013,275
+05159,Navalonguilla,2014,258
+05159,Navalonguilla,2015,264
+05159,Navalonguilla,2016,256
+05159,Navalonguilla,2017,253
+05159,Navalonguilla,2018,236
+05159,Navalonguilla,2019,226
+05159,Navalonguilla,2020,216
+05159,Navalonguilla,2021,209
+05159,Navalonguilla,2022,205
+05159,Navalonguilla,2023,194
+05159,Navalonguilla,2024,185
+05159,Navalonguilla,2025,182
+05160,Navalosa,2010,376
+05160,Navalosa,2011,369
+05160,Navalosa,2012,354
+05160,Navalosa,2013,348
+05160,Navalosa,2014,342
+05160,Navalosa,2015,333
+05160,Navalosa,2016,332
+05160,Navalosa,2017,326
+05160,Navalosa,2018,321
+05160,Navalosa,2019,308
+05160,Navalosa,2020,300
+05160,Navalosa,2021,322
+05160,Navalosa,2022,317
+05160,Navalosa,2023,323
+05160,Navalosa,2024,324
+05160,Navalosa,2025,314
+05161,Navalperal de Pinares,2010,1048
+05161,Navalperal de Pinares,2011,1066
+05161,Navalperal de Pinares,2012,1001
+05161,Navalperal de Pinares,2013,959
+05161,Navalperal de Pinares,2014,902
+05161,Navalperal de Pinares,2015,867
+05161,Navalperal de Pinares,2016,818
+05161,Navalperal de Pinares,2017,815
+05161,Navalperal de Pinares,2018,777
+05161,Navalperal de Pinares,2019,770
+05161,Navalperal de Pinares,2020,757
+05161,Navalperal de Pinares,2021,765
+05161,Navalperal de Pinares,2022,761
+05161,Navalperal de Pinares,2023,792
+05161,Navalperal de Pinares,2024,826
+05161,Navalperal de Pinares,2025,840
+05162,Navalperal de Tormes,2010,113
+05162,Navalperal de Tormes,2011,114
+05162,Navalperal de Tormes,2012,107
+05162,Navalperal de Tormes,2013,104
+05162,Navalperal de Tormes,2014,101
+05162,Navalperal de Tormes,2015,98
+05162,Navalperal de Tormes,2016,93
+05162,Navalperal de Tormes,2017,90
+05162,Navalperal de Tormes,2018,90
+05162,Navalperal de Tormes,2019,82
+05162,Navalperal de Tormes,2020,81
+05162,Navalperal de Tormes,2021,87
+05162,Navalperal de Tormes,2022,81
+05162,Navalperal de Tormes,2023,83
+05162,Navalperal de Tormes,2024,77
+05162,Navalperal de Tormes,2025,73
+05163,Navaluenga,2010,2207
+05163,Navaluenga,2011,2190
+05163,Navaluenga,2012,2152
+05163,Navaluenga,2013,2076
+05163,Navaluenga,2014,2027
+05163,Navaluenga,2015,2017
+05163,Navaluenga,2016,1967
+05163,Navaluenga,2017,1902
+05163,Navaluenga,2018,1878
+05163,Navaluenga,2019,1954
+05163,Navaluenga,2020,2018
+05163,Navaluenga,2021,2135
+05163,Navaluenga,2022,2136
+05163,Navaluenga,2023,2164
+05163,Navaluenga,2024,2172
+05163,Navaluenga,2025,2135
+05164,Navaquesera,2010,32
+05164,Navaquesera,2011,35
+05164,Navaquesera,2012,33
+05164,Navaquesera,2013,33
+05164,Navaquesera,2014,28
+05164,Navaquesera,2015,26
+05164,Navaquesera,2016,24
+05164,Navaquesera,2017,21
+05164,Navaquesera,2018,16
+05164,Navaquesera,2019,16
+05164,Navaquesera,2020,16
+05164,Navaquesera,2021,22
+05164,Navaquesera,2022,24
+05164,Navaquesera,2023,40
+05164,Navaquesera,2024,43
+05164,Navaquesera,2025,38
+05165,Navarredonda de Gredos,2010,485
+05165,Navarredonda de Gredos,2011,472
+05165,Navarredonda de Gredos,2012,485
+05165,Navarredonda de Gredos,2013,467
+05165,Navarredonda de Gredos,2014,492
+05165,Navarredonda de Gredos,2015,473
+05165,Navarredonda de Gredos,2016,458
+05165,Navarredonda de Gredos,2017,455
+05165,Navarredonda de Gredos,2018,434
+05165,Navarredonda de Gredos,2019,434
+05165,Navarredonda de Gredos,2020,430
+05165,Navarredonda de Gredos,2021,424
+05165,Navarredonda de Gredos,2022,429
+05165,Navarredonda de Gredos,2023,442
+05165,Navarredonda de Gredos,2024,446
+05165,Navarredonda de Gredos,2025,451
+05166,Navarredondilla,2010,253
+05166,Navarredondilla,2011,270
+05166,Navarredondilla,2012,274
+05166,Navarredondilla,2013,246
+05166,Navarredondilla,2014,231
+05166,Navarredondilla,2015,217
+05166,Navarredondilla,2016,195
+05166,Navarredondilla,2017,184
+05166,Navarredondilla,2018,168
+05166,Navarredondilla,2019,172
+05166,Navarredondilla,2020,177
+05166,Navarredondilla,2021,175
+05166,Navarredondilla,2022,156
+05166,Navarredondilla,2023,179
+05166,Navarredondilla,2024,158
+05166,Navarredondilla,2025,146
+05167,Navarrevisca,2010,333
+05167,Navarrevisca,2011,329
+05167,Navarrevisca,2012,312
+05167,Navarrevisca,2013,295
+05167,Navarrevisca,2014,295
+05167,Navarrevisca,2015,307
+05167,Navarrevisca,2016,292
+05167,Navarrevisca,2017,285
+05167,Navarrevisca,2018,279
+05167,Navarrevisca,2019,261
+05167,Navarrevisca,2020,256
+05167,Navarrevisca,2021,272
+05167,Navarrevisca,2022,289
+05167,Navarrevisca,2023,304
+05167,Navarrevisca,2024,299
+05167,Navarrevisca,2025,281
+05168,"Navas del Marqués, Las",2010,5770
+05168,"Navas del Marqués, Las",2011,5844
+05168,"Navas del Marqués, Las",2012,5728
+05168,"Navas del Marqués, Las",2013,5608
+05168,"Navas del Marqués, Las",2014,5520
+05168,"Navas del Marqués, Las",2015,5420
+05168,"Navas del Marqués, Las",2016,5272
+05168,"Navas del Marqués, Las",2017,5187
+05168,"Navas del Marqués, Las",2018,5139
+05168,"Navas del Marqués, Las",2019,5119
+05168,"Navas del Marqués, Las",2020,5146
+05168,"Navas del Marqués, Las",2021,5231
+05168,"Navas del Marqués, Las",2022,5268
+05168,"Navas del Marqués, Las",2023,5362
+05168,"Navas del Marqués, Las",2024,5590
+05168,"Navas del Marqués, Las",2025,5670
+05169,Navatalgordo,2010,266
+05169,Navatalgordo,2011,256
+05169,Navatalgordo,2012,255
+05169,Navatalgordo,2013,234
+05169,Navatalgordo,2014,233
+05169,Navatalgordo,2015,239
+05169,Navatalgordo,2016,237
+05169,Navatalgordo,2017,233
+05169,Navatalgordo,2018,251
+05169,Navatalgordo,2019,233
+05169,Navatalgordo,2020,231
+05169,Navatalgordo,2021,243
+05169,Navatalgordo,2022,238
+05169,Navatalgordo,2023,238
+05169,Navatalgordo,2024,237
+05169,Navatalgordo,2025,230
+05170,Navatejares,2010,80
+05170,Navatejares,2011,70
+05170,Navatejares,2012,61
+05170,Navatejares,2013,55
+05170,Navatejares,2014,49
+05170,Navatejares,2015,54
+05170,Navatejares,2016,57
+05170,Navatejares,2017,54
+05170,Navatejares,2018,55
+05170,Navatejares,2019,55
+05170,Navatejares,2020,51
+05170,Navatejares,2021,55
+05170,Navatejares,2022,58
+05170,Navatejares,2023,55
+05170,Navatejares,2024,50
+05170,Navatejares,2025,48
+05171,Neila de San Miguel,2010,90
+05171,Neila de San Miguel,2011,87
+05171,Neila de San Miguel,2012,84
+05171,Neila de San Miguel,2013,79
+05171,Neila de San Miguel,2014,79
+05171,Neila de San Miguel,2015,73
+05171,Neila de San Miguel,2016,73
+05171,Neila de San Miguel,2017,71
+05171,Neila de San Miguel,2018,69
+05171,Neila de San Miguel,2019,65
+05171,Neila de San Miguel,2020,67
+05171,Neila de San Miguel,2021,65
+05171,Neila de San Miguel,2022,64
+05171,Neila de San Miguel,2023,62
+05171,Neila de San Miguel,2024,62
+05171,Neila de San Miguel,2025,66
+05172,Niharra,2010,154
+05172,Niharra,2011,161
+05172,Niharra,2012,170
+05172,Niharra,2013,161
+05172,Niharra,2014,154
+05172,Niharra,2015,172
+05172,Niharra,2016,178
+05172,Niharra,2017,188
+05172,Niharra,2018,184
+05172,Niharra,2019,180
+05172,Niharra,2020,202
+05172,Niharra,2021,188
+05172,Niharra,2022,164
+05172,Niharra,2023,177
+05172,Niharra,2024,183
+05172,Niharra,2025,167
+05173,Ojos-Albos,2010,59
+05173,Ojos-Albos,2011,63
+05173,Ojos-Albos,2012,60
+05173,Ojos-Albos,2013,58
+05173,Ojos-Albos,2014,64
+05173,Ojos-Albos,2015,67
+05173,Ojos-Albos,2016,67
+05173,Ojos-Albos,2017,60
+05173,Ojos-Albos,2018,63
+05173,Ojos-Albos,2019,82
+05173,Ojos-Albos,2020,76
+05173,Ojos-Albos,2021,82
+05173,Ojos-Albos,2022,83
+05173,Ojos-Albos,2023,91
+05173,Ojos-Albos,2024,96
+05173,Ojos-Albos,2025,89
+05174,Orbita,2010,101
+05174,Orbita,2011,97
+05174,Orbita,2012,87
+05174,Orbita,2013,84
+05174,Orbita,2014,80
+05174,Orbita,2015,80
+05174,Orbita,2016,78
+05174,Orbita,2017,76
+05174,Orbita,2018,75
+05174,Orbita,2019,75
+05174,Orbita,2020,69
+05174,Orbita,2021,73
+05174,Orbita,2022,79
+05174,Orbita,2023,70
+05174,Orbita,2024,69
+05174,Orbita,2025,70
+05175,"Oso, El",2010,212
+05175,"Oso, El",2011,212
+05175,"Oso, El",2012,210
+05175,"Oso, El",2013,202
+05175,"Oso, El",2014,187
+05175,"Oso, El",2015,176
+05175,"Oso, El",2016,173
+05175,"Oso, El",2017,174
+05175,"Oso, El",2018,172
+05175,"Oso, El",2019,160
+05175,"Oso, El",2020,158
+05175,"Oso, El",2021,149
+05175,"Oso, El",2022,144
+05175,"Oso, El",2023,136
+05175,"Oso, El",2024,129
+05175,"Oso, El",2025,125
+05176,Padiernos,2010,256
+05176,Padiernos,2011,261
+05176,Padiernos,2012,275
+05176,Padiernos,2013,286
+05176,Padiernos,2014,290
+05176,Padiernos,2015,292
+05176,Padiernos,2016,291
+05176,Padiernos,2017,269
+05176,Padiernos,2018,272
+05176,Padiernos,2019,271
+05176,Padiernos,2020,273
+05176,Padiernos,2021,280
+05176,Padiernos,2022,287
+05176,Padiernos,2023,276
+05176,Padiernos,2024,275
+05176,Padiernos,2025,277
+05177,Pajares de Adaja,2010,194
+05177,Pajares de Adaja,2011,207
+05177,Pajares de Adaja,2012,194
+05177,Pajares de Adaja,2013,185
+05177,Pajares de Adaja,2014,182
+05177,Pajares de Adaja,2015,191
+05177,Pajares de Adaja,2016,186
+05177,Pajares de Adaja,2017,170
+05177,Pajares de Adaja,2018,154
+05177,Pajares de Adaja,2019,149
+05177,Pajares de Adaja,2020,138
+05177,Pajares de Adaja,2021,137
+05177,Pajares de Adaja,2022,127
+05177,Pajares de Adaja,2023,135
+05177,Pajares de Adaja,2024,127
+05177,Pajares de Adaja,2025,123
+05178,Palacios de Goda,2010,449
+05178,Palacios de Goda,2011,456
+05178,Palacios de Goda,2012,447
+05178,Palacios de Goda,2013,445
+05178,Palacios de Goda,2014,425
+05178,Palacios de Goda,2015,418
+05178,Palacios de Goda,2016,423
+05178,Palacios de Goda,2017,416
+05178,Palacios de Goda,2018,402
+05178,Palacios de Goda,2019,400
+05178,Palacios de Goda,2020,389
+05178,Palacios de Goda,2021,387
+05178,Palacios de Goda,2022,384
+05178,Palacios de Goda,2023,407
+05178,Palacios de Goda,2024,397
+05178,Palacios de Goda,2025,396
+05179,Papatrigo,2010,269
+05179,Papatrigo,2011,272
+05179,Papatrigo,2012,265
+05179,Papatrigo,2013,261
+05179,Papatrigo,2014,258
+05179,Papatrigo,2015,253
+05179,Papatrigo,2016,252
+05179,Papatrigo,2017,236
+05179,Papatrigo,2018,232
+05179,Papatrigo,2019,226
+05179,Papatrigo,2020,227
+05179,Papatrigo,2021,228
+05179,Papatrigo,2022,230
+05179,Papatrigo,2023,221
+05179,Papatrigo,2024,219
+05179,Papatrigo,2025,215
+05180,"Parral, El",2010,115
+05180,"Parral, El",2011,112
+05180,"Parral, El",2012,106
+05180,"Parral, El",2013,88
+05180,"Parral, El",2014,86
+05180,"Parral, El",2015,79
+05180,"Parral, El",2016,74
+05180,"Parral, El",2017,75
+05180,"Parral, El",2018,72
+05180,"Parral, El",2019,67
+05180,"Parral, El",2020,62
+05180,"Parral, El",2021,61
+05180,"Parral, El",2022,59
+05180,"Parral, El",2023,61
+05180,"Parral, El",2024,62
+05180,"Parral, El",2025,64
+05181,Pascualcobo,2010,40
+05181,Pascualcobo,2011,39
+05181,Pascualcobo,2012,42
+05181,Pascualcobo,2013,38
+05181,Pascualcobo,2014,41
+05181,Pascualcobo,2015,39
+05181,Pascualcobo,2016,50
+05181,Pascualcobo,2017,43
+05181,Pascualcobo,2018,43
+05181,Pascualcobo,2019,45
+05181,Pascualcobo,2020,43
+05181,Pascualcobo,2021,41
+05181,Pascualcobo,2022,42
+05181,Pascualcobo,2023,38
+05181,Pascualcobo,2024,39
+05181,Pascualcobo,2025,38
+05182,Pedro Bernardo,2010,1013
+05182,Pedro Bernardo,2011,1006
+05182,Pedro Bernardo,2012,968
+05182,Pedro Bernardo,2013,938
+05182,Pedro Bernardo,2014,927
+05182,Pedro Bernardo,2015,921
+05182,Pedro Bernardo,2016,892
+05182,Pedro Bernardo,2017,876
+05182,Pedro Bernardo,2018,844
+05182,Pedro Bernardo,2019,817
+05182,Pedro Bernardo,2020,787
+05182,Pedro Bernardo,2021,807
+05182,Pedro Bernardo,2022,797
+05182,Pedro Bernardo,2023,771
+05182,Pedro Bernardo,2024,758
+05182,Pedro Bernardo,2025,743
+05183,Pedro-Rodríguez,2010,211
+05183,Pedro-Rodríguez,2011,198
+05183,Pedro-Rodríguez,2012,187
+05183,Pedro-Rodríguez,2013,177
+05183,Pedro-Rodríguez,2014,168
+05183,Pedro-Rodríguez,2015,158
+05183,Pedro-Rodríguez,2016,151
+05183,Pedro-Rodríguez,2017,148
+05183,Pedro-Rodríguez,2018,140
+05183,Pedro-Rodríguez,2019,134
+05183,Pedro-Rodríguez,2020,133
+05183,Pedro-Rodríguez,2021,135
+05183,Pedro-Rodríguez,2022,138
+05183,Pedro-Rodríguez,2023,135
+05183,Pedro-Rodríguez,2024,134
+05183,Pedro-Rodríguez,2025,131
+05184,Peguerinos,2010,323
+05184,Peguerinos,2011,306
+05184,Peguerinos,2012,339
+05184,Peguerinos,2013,331
+05184,Peguerinos,2014,330
+05184,Peguerinos,2015,312
+05184,Peguerinos,2016,308
+05184,Peguerinos,2017,280
+05184,Peguerinos,2018,272
+05184,Peguerinos,2019,272
+05184,Peguerinos,2020,275
+05184,Peguerinos,2021,273
+05184,Peguerinos,2022,282
+05184,Peguerinos,2023,303
+05184,Peguerinos,2024,294
+05184,Peguerinos,2025,283
+05185,Peñalba de Ávila,2010,127
+05185,Peñalba de Ávila,2011,123
+05185,Peñalba de Ávila,2012,129
+05185,Peñalba de Ávila,2013,117
+05185,Peñalba de Ávila,2014,115
+05185,Peñalba de Ávila,2015,114
+05185,Peñalba de Ávila,2016,108
+05185,Peñalba de Ávila,2017,109
+05185,Peñalba de Ávila,2018,113
+05185,Peñalba de Ávila,2019,102
+05185,Peñalba de Ávila,2020,105
+05185,Peñalba de Ávila,2021,116
+05185,Peñalba de Ávila,2022,109
+05185,Peñalba de Ávila,2023,103
+05185,Peñalba de Ávila,2024,105
+05185,Peñalba de Ávila,2025,104
+05186,Piedrahíta,2010,2073
+05186,Piedrahíta,2011,2014
+05186,Piedrahíta,2012,2054
+05186,Piedrahíta,2013,1965
+05186,Piedrahíta,2014,1990
+05186,Piedrahíta,2015,1884
+05186,Piedrahíta,2016,1848
+05186,Piedrahíta,2017,1823
+05186,Piedrahíta,2018,1811
+05186,Piedrahíta,2019,1822
+05186,Piedrahíta,2020,1802
+05186,Piedrahíta,2021,1754
+05186,Piedrahíta,2022,1720
+05186,Piedrahíta,2023,1662
+05186,Piedrahíta,2024,1637
+05186,Piedrahíta,2025,1637
+05187,Piedralaves,2010,2194
+05187,Piedralaves,2011,2298
+05187,Piedralaves,2012,2288
+05187,Piedralaves,2013,2300
+05187,Piedralaves,2014,2265
+05187,Piedralaves,2015,2208
+05187,Piedralaves,2016,2130
+05187,Piedralaves,2017,2105
+05187,Piedralaves,2018,2057
+05187,Piedralaves,2019,2061
+05187,Piedralaves,2020,2070
+05187,Piedralaves,2021,2136
+05187,Piedralaves,2022,2123
+05187,Piedralaves,2023,2136
+05187,Piedralaves,2024,2150
+05187,Piedralaves,2025,2183
+05188,Poveda,2010,66
+05188,Poveda,2011,61
+05188,Poveda,2012,58
+05188,Poveda,2013,58
+05188,Poveda,2014,56
+05188,Poveda,2015,50
+05188,Poveda,2016,47
+05188,Poveda,2017,47
+05188,Poveda,2018,45
+05188,Poveda,2019,42
+05188,Poveda,2020,39
+05188,Poveda,2021,38
+05188,Poveda,2022,43
+05188,Poveda,2023,34
+05188,Poveda,2024,33
+05188,Poveda,2025,30
+05189,Poyales del Hoyo,2010,620
+05189,Poyales del Hoyo,2011,598
+05189,Poyales del Hoyo,2012,616
+05189,Poyales del Hoyo,2013,579
+05189,Poyales del Hoyo,2014,530
+05189,Poyales del Hoyo,2015,557
+05189,Poyales del Hoyo,2016,556
+05189,Poyales del Hoyo,2017,521
+05189,Poyales del Hoyo,2018,482
+05189,Poyales del Hoyo,2019,453
+05189,Poyales del Hoyo,2020,458
+05189,Poyales del Hoyo,2021,428
+05189,Poyales del Hoyo,2022,463
+05189,Poyales del Hoyo,2023,493
+05189,Poyales del Hoyo,2024,487
+05189,Poyales del Hoyo,2025,498
+05190,Pozanco,2010,65
+05190,Pozanco,2011,62
+05190,Pozanco,2012,61
+05190,Pozanco,2013,58
+05190,Pozanco,2014,57
+05190,Pozanco,2015,53
+05190,Pozanco,2016,50
+05190,Pozanco,2017,50
+05190,Pozanco,2018,49
+05190,Pozanco,2019,49
+05190,Pozanco,2020,53
+05190,Pozanco,2021,49
+05190,Pozanco,2022,49
+05190,Pozanco,2023,56
+05190,Pozanco,2024,60
+05190,Pozanco,2025,57
+05191,Pradosegar,2010,157
+05191,Pradosegar,2011,153
+05191,Pradosegar,2012,145
+05191,Pradosegar,2013,122
+05191,Pradosegar,2014,140
+05191,Pradosegar,2015,139
+05191,Pradosegar,2016,132
+05191,Pradosegar,2017,132
+05191,Pradosegar,2018,126
+05191,Pradosegar,2019,124
+05191,Pradosegar,2020,109
+05191,Pradosegar,2021,104
+05191,Pradosegar,2022,122
+05191,Pradosegar,2023,119
+05191,Pradosegar,2024,117
+05191,Pradosegar,2025,109
+05192,Puerto Castilla,2010,113
+05192,Puerto Castilla,2011,107
+05192,Puerto Castilla,2012,102
+05192,Puerto Castilla,2013,109
+05192,Puerto Castilla,2014,112
+05192,Puerto Castilla,2015,116
+05192,Puerto Castilla,2016,116
+05192,Puerto Castilla,2017,114
+05192,Puerto Castilla,2018,107
+05192,Puerto Castilla,2019,106
+05192,Puerto Castilla,2020,107
+05192,Puerto Castilla,2021,114
+05192,Puerto Castilla,2022,111
+05192,Puerto Castilla,2023,100
+05192,Puerto Castilla,2024,98
+05192,Puerto Castilla,2025,99
+05193,Rasueros,2010,250
+05193,Rasueros,2011,238
+05193,Rasueros,2012,231
+05193,Rasueros,2013,222
+05193,Rasueros,2014,211
+05193,Rasueros,2015,201
+05193,Rasueros,2016,201
+05193,Rasueros,2017,194
+05193,Rasueros,2018,181
+05193,Rasueros,2019,182
+05193,Rasueros,2020,174
+05193,Rasueros,2021,168
+05193,Rasueros,2022,161
+05193,Rasueros,2023,161
+05193,Rasueros,2024,160
+05193,Rasueros,2025,150
+05194,Riocabado,2010,184
+05194,Riocabado,2011,176
+05194,Riocabado,2012,171
+05194,Riocabado,2013,164
+05194,Riocabado,2014,157
+05194,Riocabado,2015,150
+05194,Riocabado,2016,150
+05194,Riocabado,2017,151
+05194,Riocabado,2018,146
+05194,Riocabado,2019,140
+05194,Riocabado,2020,137
+05194,Riocabado,2021,131
+05194,Riocabado,2022,133
+05194,Riocabado,2023,131
+05194,Riocabado,2024,125
+05194,Riocabado,2025,129
+05195,Riofrío,2010,252
+05195,Riofrío,2011,255
+05195,Riofrío,2012,247
+05195,Riofrío,2013,225
+05195,Riofrío,2014,241
+05195,Riofrío,2015,233
+05195,Riofrío,2016,224
+05195,Riofrío,2017,223
+05195,Riofrío,2018,227
+05195,Riofrío,2019,215
+05195,Riofrío,2020,203
+05195,Riofrío,2021,196
+05195,Riofrío,2022,194
+05195,Riofrío,2023,195
+05195,Riofrío,2024,191
+05195,Riofrío,2025,188
+05196,Rivilla de Barajas,2010,78
+05196,Rivilla de Barajas,2011,76
+05196,Rivilla de Barajas,2012,79
+05196,Rivilla de Barajas,2013,70
+05196,Rivilla de Barajas,2014,69
+05196,Rivilla de Barajas,2015,67
+05196,Rivilla de Barajas,2016,58
+05196,Rivilla de Barajas,2017,59
+05196,Rivilla de Barajas,2018,65
+05196,Rivilla de Barajas,2019,62
+05196,Rivilla de Barajas,2020,67
+05196,Rivilla de Barajas,2021,67
+05196,Rivilla de Barajas,2022,58
+05196,Rivilla de Barajas,2023,62
+05196,Rivilla de Barajas,2024,56
+05196,Rivilla de Barajas,2025,59
+05197,Salobral,2010,124
+05197,Salobral,2011,127
+05197,Salobral,2012,131
+05197,Salobral,2013,126
+05197,Salobral,2014,123
+05197,Salobral,2015,110
+05197,Salobral,2016,107
+05197,Salobral,2017,102
+05197,Salobral,2018,116
+05197,Salobral,2019,113
+05197,Salobral,2020,112
+05197,Salobral,2021,118
+05197,Salobral,2022,110
+05197,Salobral,2023,111
+05197,Salobral,2024,102
+05197,Salobral,2025,109
+05198,Salvadiós,2010,93
+05198,Salvadiós,2011,86
+05198,Salvadiós,2012,85
+05198,Salvadiós,2013,83
+05198,Salvadiós,2014,82
+05198,Salvadiós,2015,80
+05198,Salvadiós,2016,77
+05198,Salvadiós,2017,75
+05198,Salvadiós,2018,75
+05198,Salvadiós,2019,73
+05198,Salvadiós,2020,69
+05198,Salvadiós,2021,67
+05198,Salvadiós,2022,74
+05198,Salvadiós,2023,77
+05198,Salvadiós,2024,71
+05198,Salvadiós,2025,67
+05199,San Bartolomé de Béjar,2010,45
+05199,San Bartolomé de Béjar,2011,49
+05199,San Bartolomé de Béjar,2012,47
+05199,San Bartolomé de Béjar,2013,48
+05199,San Bartolomé de Béjar,2014,44
+05199,San Bartolomé de Béjar,2015,42
+05199,San Bartolomé de Béjar,2016,41
+05199,San Bartolomé de Béjar,2017,41
+05199,San Bartolomé de Béjar,2018,42
+05199,San Bartolomé de Béjar,2019,37
+05199,San Bartolomé de Béjar,2020,39
+05199,San Bartolomé de Béjar,2021,44
+05199,San Bartolomé de Béjar,2022,47
+05199,San Bartolomé de Béjar,2023,54
+05199,San Bartolomé de Béjar,2024,49
+05199,San Bartolomé de Béjar,2025,44
+05200,San Bartolomé de Corneja,2010,65
+05200,San Bartolomé de Corneja,2011,64
+05200,San Bartolomé de Corneja,2012,65
+05200,San Bartolomé de Corneja,2013,60
+05200,San Bartolomé de Corneja,2014,59
+05200,San Bartolomé de Corneja,2015,54
+05200,San Bartolomé de Corneja,2016,48
+05200,San Bartolomé de Corneja,2017,48
+05200,San Bartolomé de Corneja,2018,43
+05200,San Bartolomé de Corneja,2019,46
+05200,San Bartolomé de Corneja,2020,44
+05200,San Bartolomé de Corneja,2021,40
+05200,San Bartolomé de Corneja,2022,38
+05200,San Bartolomé de Corneja,2023,37
+05200,San Bartolomé de Corneja,2024,35
+05200,San Bartolomé de Corneja,2025,32
+05201,San Bartolomé de Pinares,2010,634
+05201,San Bartolomé de Pinares,2011,627
+05201,San Bartolomé de Pinares,2012,621
+05201,San Bartolomé de Pinares,2013,613
+05201,San Bartolomé de Pinares,2014,599
+05201,San Bartolomé de Pinares,2015,597
+05201,San Bartolomé de Pinares,2016,581
+05201,San Bartolomé de Pinares,2017,563
+05201,San Bartolomé de Pinares,2018,553
+05201,San Bartolomé de Pinares,2019,541
+05201,San Bartolomé de Pinares,2020,534
+05201,San Bartolomé de Pinares,2021,521
+05201,San Bartolomé de Pinares,2022,510
+05201,San Bartolomé de Pinares,2023,501
+05201,San Bartolomé de Pinares,2024,489
+05201,San Bartolomé de Pinares,2025,479
+05204,Sanchidrián,2010,856
+05204,Sanchidrián,2011,845
+05204,Sanchidrián,2012,840
+05204,Sanchidrián,2013,818
+05204,Sanchidrián,2014,799
+05204,Sanchidrián,2015,768
+05204,Sanchidrián,2016,748
+05204,Sanchidrián,2017,738
+05204,Sanchidrián,2018,726
+05204,Sanchidrián,2019,716
+05204,Sanchidrián,2020,714
+05204,Sanchidrián,2021,727
+05204,Sanchidrián,2022,715
+05204,Sanchidrián,2023,710
+05204,Sanchidrián,2024,708
+05204,Sanchidrián,2025,720
+05205,Sanchorreja,2010,100
+05205,Sanchorreja,2011,95
+05205,Sanchorreja,2012,92
+05205,Sanchorreja,2013,86
+05205,Sanchorreja,2014,85
+05205,Sanchorreja,2015,91
+05205,Sanchorreja,2016,85
+05205,Sanchorreja,2017,81
+05205,Sanchorreja,2018,86
+05205,Sanchorreja,2019,84
+05205,Sanchorreja,2020,83
+05205,Sanchorreja,2021,85
+05205,Sanchorreja,2022,84
+05205,Sanchorreja,2023,80
+05205,Sanchorreja,2024,79
+05205,Sanchorreja,2025,77
+05206,San Esteban de los Patos,2010,26
+05206,San Esteban de los Patos,2011,35
+05206,San Esteban de los Patos,2012,36
+05206,San Esteban de los Patos,2013,36
+05206,San Esteban de los Patos,2014,33
+05206,San Esteban de los Patos,2015,34
+05206,San Esteban de los Patos,2016,36
+05206,San Esteban de los Patos,2017,33
+05206,San Esteban de los Patos,2018,30
+05206,San Esteban de los Patos,2019,31
+05206,San Esteban de los Patos,2020,23
+05206,San Esteban de los Patos,2021,23
+05206,San Esteban de los Patos,2022,20
+05206,San Esteban de los Patos,2023,20
+05206,San Esteban de los Patos,2024,20
+05206,San Esteban de los Patos,2025,19
+05207,San Esteban del Valle,2010,846
+05207,San Esteban del Valle,2011,850
+05207,San Esteban del Valle,2012,833
+05207,San Esteban del Valle,2013,811
+05207,San Esteban del Valle,2014,816
+05207,San Esteban del Valle,2015,800
+05207,San Esteban del Valle,2016,791
+05207,San Esteban del Valle,2017,770
+05207,San Esteban del Valle,2018,747
+05207,San Esteban del Valle,2019,720
+05207,San Esteban del Valle,2020,718
+05207,San Esteban del Valle,2021,736
+05207,San Esteban del Valle,2022,759
+05207,San Esteban del Valle,2023,745
+05207,San Esteban del Valle,2024,734
+05207,San Esteban del Valle,2025,735
+05208,San Esteban de Zapardiel,2010,57
+05208,San Esteban de Zapardiel,2011,58
+05208,San Esteban de Zapardiel,2012,52
+05208,San Esteban de Zapardiel,2013,47
+05208,San Esteban de Zapardiel,2014,40
+05208,San Esteban de Zapardiel,2015,41
+05208,San Esteban de Zapardiel,2016,40
+05208,San Esteban de Zapardiel,2017,38
+05208,San Esteban de Zapardiel,2018,36
+05208,San Esteban de Zapardiel,2019,37
+05208,San Esteban de Zapardiel,2020,40
+05208,San Esteban de Zapardiel,2021,45
+05208,San Esteban de Zapardiel,2022,41
+05208,San Esteban de Zapardiel,2023,39
+05208,San Esteban de Zapardiel,2024,40
+05208,San Esteban de Zapardiel,2025,40
+05209,San García de Ingelmos,2010,113
+05209,San García de Ingelmos,2011,106
+05209,San García de Ingelmos,2012,102
+05209,San García de Ingelmos,2013,93
+05209,San García de Ingelmos,2014,86
+05209,San García de Ingelmos,2015,82
+05209,San García de Ingelmos,2016,85
+05209,San García de Ingelmos,2017,82
+05209,San García de Ingelmos,2018,80
+05209,San García de Ingelmos,2019,75
+05209,San García de Ingelmos,2020,75
+05209,San García de Ingelmos,2021,71
+05209,San García de Ingelmos,2022,67
+05209,San García de Ingelmos,2023,70
+05209,San García de Ingelmos,2024,66
+05209,San García de Ingelmos,2025,64
+05210,San Juan de la Encinilla,2010,102
+05210,San Juan de la Encinilla,2011,103
+05210,San Juan de la Encinilla,2012,103
+05210,San Juan de la Encinilla,2013,97
+05210,San Juan de la Encinilla,2014,100
+05210,San Juan de la Encinilla,2015,90
+05210,San Juan de la Encinilla,2016,89
+05210,San Juan de la Encinilla,2017,86
+05210,San Juan de la Encinilla,2018,86
+05210,San Juan de la Encinilla,2019,82
+05210,San Juan de la Encinilla,2020,80
+05210,San Juan de la Encinilla,2021,74
+05210,San Juan de la Encinilla,2022,73
+05210,San Juan de la Encinilla,2023,65
+05210,San Juan de la Encinilla,2024,70
+05210,San Juan de la Encinilla,2025,70
+05211,San Juan de la Nava,2010,513
+05211,San Juan de la Nava,2011,516
+05211,San Juan de la Nava,2012,532
+05211,San Juan de la Nava,2013,535
+05211,San Juan de la Nava,2014,522
+05211,San Juan de la Nava,2015,518
+05211,San Juan de la Nava,2016,512
+05211,San Juan de la Nava,2017,500
+05211,San Juan de la Nava,2018,473
+05211,San Juan de la Nava,2019,468
+05211,San Juan de la Nava,2020,459
+05211,San Juan de la Nava,2021,466
+05211,San Juan de la Nava,2022,443
+05211,San Juan de la Nava,2023,435
+05211,San Juan de la Nava,2024,426
+05211,San Juan de la Nava,2025,422
+05212,San Juan del Molinillo,2010,300
+05212,San Juan del Molinillo,2011,291
+05212,San Juan del Molinillo,2012,289
+05212,San Juan del Molinillo,2013,254
+05212,San Juan del Molinillo,2014,244
+05212,San Juan del Molinillo,2015,227
+05212,San Juan del Molinillo,2016,216
+05212,San Juan del Molinillo,2017,205
+05212,San Juan del Molinillo,2018,199
+05212,San Juan del Molinillo,2019,197
+05212,San Juan del Molinillo,2020,196
+05212,San Juan del Molinillo,2021,206
+05212,San Juan del Molinillo,2022,200
+05212,San Juan del Molinillo,2023,234
+05212,San Juan del Molinillo,2024,234
+05212,San Juan del Molinillo,2025,238
+05213,San Juan del Olmo,2010,126
+05213,San Juan del Olmo,2011,120
+05213,San Juan del Olmo,2012,113
+05213,San Juan del Olmo,2013,124
+05213,San Juan del Olmo,2014,117
+05213,San Juan del Olmo,2015,112
+05213,San Juan del Olmo,2016,104
+05213,San Juan del Olmo,2017,104
+05213,San Juan del Olmo,2018,105
+05213,San Juan del Olmo,2019,97
+05213,San Juan del Olmo,2020,90
+05213,San Juan del Olmo,2021,85
+05213,San Juan del Olmo,2022,86
+05213,San Juan del Olmo,2023,80
+05213,San Juan del Olmo,2024,81
+05213,San Juan del Olmo,2025,73
+05214,San Lorenzo de Tormes,2010,59
+05214,San Lorenzo de Tormes,2011,58
+05214,San Lorenzo de Tormes,2012,56
+05214,San Lorenzo de Tormes,2013,45
+05214,San Lorenzo de Tormes,2014,45
+05214,San Lorenzo de Tormes,2015,42
+05214,San Lorenzo de Tormes,2016,41
+05214,San Lorenzo de Tormes,2017,36
+05214,San Lorenzo de Tormes,2018,37
+05214,San Lorenzo de Tormes,2019,31
+05214,San Lorenzo de Tormes,2020,27
+05214,San Lorenzo de Tormes,2021,33
+05214,San Lorenzo de Tormes,2022,35
+05214,San Lorenzo de Tormes,2023,32
+05214,San Lorenzo de Tormes,2024,30
+05214,San Lorenzo de Tormes,2025,32
+05215,San Martín de la Vega del Alberche,2010,210
+05215,San Martín de la Vega del Alberche,2011,198
+05215,San Martín de la Vega del Alberche,2012,197
+05215,San Martín de la Vega del Alberche,2013,195
+05215,San Martín de la Vega del Alberche,2014,187
+05215,San Martín de la Vega del Alberche,2015,181
+05215,San Martín de la Vega del Alberche,2016,177
+05215,San Martín de la Vega del Alberche,2017,177
+05215,San Martín de la Vega del Alberche,2018,174
+05215,San Martín de la Vega del Alberche,2019,168
+05215,San Martín de la Vega del Alberche,2020,166
+05215,San Martín de la Vega del Alberche,2021,163
+05215,San Martín de la Vega del Alberche,2022,162
+05215,San Martín de la Vega del Alberche,2023,161
+05215,San Martín de la Vega del Alberche,2024,153
+05215,San Martín de la Vega del Alberche,2025,163
+05216,San Martín del Pimpollar,2010,235
+05216,San Martín del Pimpollar,2011,228
+05216,San Martín del Pimpollar,2012,216
+05216,San Martín del Pimpollar,2013,184
+05216,San Martín del Pimpollar,2014,186
+05216,San Martín del Pimpollar,2015,185
+05216,San Martín del Pimpollar,2016,177
+05216,San Martín del Pimpollar,2017,183
+05216,San Martín del Pimpollar,2018,189
+05216,San Martín del Pimpollar,2019,189
+05216,San Martín del Pimpollar,2020,186
+05216,San Martín del Pimpollar,2021,188
+05216,San Martín del Pimpollar,2022,213
+05216,San Martín del Pimpollar,2023,220
+05216,San Martín del Pimpollar,2024,219
+05216,San Martín del Pimpollar,2025,221
+05217,San Miguel de Corneja,2010,81
+05217,San Miguel de Corneja,2011,79
+05217,San Miguel de Corneja,2012,75
+05217,San Miguel de Corneja,2013,70
+05217,San Miguel de Corneja,2014,64
+05217,San Miguel de Corneja,2015,62
+05217,San Miguel de Corneja,2016,57
+05217,San Miguel de Corneja,2017,59
+05217,San Miguel de Corneja,2018,55
+05217,San Miguel de Corneja,2019,57
+05217,San Miguel de Corneja,2020,53
+05217,San Miguel de Corneja,2021,53
+05217,San Miguel de Corneja,2022,55
+05217,San Miguel de Corneja,2023,70
+05217,San Miguel de Corneja,2024,70
+05217,San Miguel de Corneja,2025,65
+05218,San Miguel de Serrezuela,2010,162
+05218,San Miguel de Serrezuela,2011,164
+05218,San Miguel de Serrezuela,2012,159
+05218,San Miguel de Serrezuela,2013,134
+05218,San Miguel de Serrezuela,2014,141
+05218,San Miguel de Serrezuela,2015,137
+05218,San Miguel de Serrezuela,2016,132
+05218,San Miguel de Serrezuela,2017,123
+05218,San Miguel de Serrezuela,2018,125
+05218,San Miguel de Serrezuela,2019,115
+05218,San Miguel de Serrezuela,2020,115
+05218,San Miguel de Serrezuela,2021,112
+05218,San Miguel de Serrezuela,2022,106
+05218,San Miguel de Serrezuela,2023,103
+05218,San Miguel de Serrezuela,2024,106
+05218,San Miguel de Serrezuela,2025,103
+05219,San Pascual,2010,49
+05219,San Pascual,2011,48
+05219,San Pascual,2012,52
+05219,San Pascual,2013,50
+05219,San Pascual,2014,49
+05219,San Pascual,2015,43
+05219,San Pascual,2016,43
+05219,San Pascual,2017,42
+05219,San Pascual,2018,44
+05219,San Pascual,2019,44
+05219,San Pascual,2020,39
+05219,San Pascual,2021,43
+05219,San Pascual,2022,43
+05219,San Pascual,2023,43
+05219,San Pascual,2024,45
+05219,San Pascual,2025,44
+05220,San Pedro del Arroyo,2010,509
+05220,San Pedro del Arroyo,2011,487
+05220,San Pedro del Arroyo,2012,471
+05220,San Pedro del Arroyo,2013,464
+05220,San Pedro del Arroyo,2014,460
+05220,San Pedro del Arroyo,2015,455
+05220,San Pedro del Arroyo,2016,441
+05220,San Pedro del Arroyo,2017,427
+05220,San Pedro del Arroyo,2018,428
+05220,San Pedro del Arroyo,2019,431
+05220,San Pedro del Arroyo,2020,422
+05220,San Pedro del Arroyo,2021,445
+05220,San Pedro del Arroyo,2022,452
+05220,San Pedro del Arroyo,2023,500
+05220,San Pedro del Arroyo,2024,501
+05220,San Pedro del Arroyo,2025,516
+05221,Santa Cruz del Valle,2010,469
+05221,Santa Cruz del Valle,2011,444
+05221,Santa Cruz del Valle,2012,426
+05221,Santa Cruz del Valle,2013,421
+05221,Santa Cruz del Valle,2014,414
+05221,Santa Cruz del Valle,2015,385
+05221,Santa Cruz del Valle,2016,379
+05221,Santa Cruz del Valle,2017,370
+05221,Santa Cruz del Valle,2018,365
+05221,Santa Cruz del Valle,2019,341
+05221,Santa Cruz del Valle,2020,332
+05221,Santa Cruz del Valle,2021,324
+05221,Santa Cruz del Valle,2022,329
+05221,Santa Cruz del Valle,2023,322
+05221,Santa Cruz del Valle,2024,304
+05221,Santa Cruz del Valle,2025,295
+05222,Santa Cruz de Pinares,2010,184
+05222,Santa Cruz de Pinares,2011,167
+05222,Santa Cruz de Pinares,2012,161
+05222,Santa Cruz de Pinares,2013,140
+05222,Santa Cruz de Pinares,2014,163
+05222,Santa Cruz de Pinares,2015,157
+05222,Santa Cruz de Pinares,2016,147
+05222,Santa Cruz de Pinares,2017,146
+05222,Santa Cruz de Pinares,2018,141
+05222,Santa Cruz de Pinares,2019,159
+05222,Santa Cruz de Pinares,2020,148
+05222,Santa Cruz de Pinares,2021,162
+05222,Santa Cruz de Pinares,2022,158
+05222,Santa Cruz de Pinares,2023,172
+05222,Santa Cruz de Pinares,2024,170
+05222,Santa Cruz de Pinares,2025,169
+05224,Santa María del Arroyo,2010,105
+05224,Santa María del Arroyo,2011,103
+05224,Santa María del Arroyo,2012,97
+05224,Santa María del Arroyo,2013,105
+05224,Santa María del Arroyo,2014,112
+05224,Santa María del Arroyo,2015,114
+05224,Santa María del Arroyo,2016,111
+05224,Santa María del Arroyo,2017,112
+05224,Santa María del Arroyo,2018,111
+05224,Santa María del Arroyo,2019,105
+05224,Santa María del Arroyo,2020,105
+05224,Santa María del Arroyo,2021,105
+05224,Santa María del Arroyo,2022,111
+05224,Santa María del Arroyo,2023,101
+05224,Santa María del Arroyo,2024,102
+05224,Santa María del Arroyo,2025,103
+05225,Santa María del Berrocal,2010,482
+05225,Santa María del Berrocal,2011,466
+05225,Santa María del Berrocal,2012,443
+05225,Santa María del Berrocal,2013,438
+05225,Santa María del Berrocal,2014,420
+05225,Santa María del Berrocal,2015,391
+05225,Santa María del Berrocal,2016,382
+05225,Santa María del Berrocal,2017,416
+05225,Santa María del Berrocal,2018,403
+05225,Santa María del Berrocal,2019,392
+05225,Santa María del Berrocal,2020,388
+05225,Santa María del Berrocal,2021,373
+05225,Santa María del Berrocal,2022,388
+05225,Santa María del Berrocal,2023,374
+05225,Santa María del Berrocal,2024,382
+05225,Santa María del Berrocal,2025,372
+05226,Santa María de los Caballeros,2010,98
+05226,Santa María de los Caballeros,2011,95
+05226,Santa María de los Caballeros,2012,92
+05226,Santa María de los Caballeros,2013,80
+05226,Santa María de los Caballeros,2014,80
+05226,Santa María de los Caballeros,2015,79
+05226,Santa María de los Caballeros,2016,79
+05226,Santa María de los Caballeros,2017,74
+05226,Santa María de los Caballeros,2018,73
+05226,Santa María de los Caballeros,2019,66
+05226,Santa María de los Caballeros,2020,63
+05226,Santa María de los Caballeros,2021,66
+05226,Santa María de los Caballeros,2022,61
+05226,Santa María de los Caballeros,2023,67
+05226,Santa María de los Caballeros,2024,72
+05226,Santa María de los Caballeros,2025,53
+05227,Santa María del Tiétar,2010,619
+05227,Santa María del Tiétar,2011,593
+05227,Santa María del Tiétar,2012,568
+05227,Santa María del Tiétar,2013,553
+05227,Santa María del Tiétar,2014,540
+05227,Santa María del Tiétar,2015,526
+05227,Santa María del Tiétar,2016,483
+05227,Santa María del Tiétar,2017,460
+05227,Santa María del Tiétar,2018,436
+05227,Santa María del Tiétar,2019,445
+05227,Santa María del Tiétar,2020,447
+05227,Santa María del Tiétar,2021,484
+05227,Santa María del Tiétar,2022,499
+05227,Santa María del Tiétar,2023,533
+05227,Santa María del Tiétar,2024,553
+05227,Santa María del Tiétar,2025,582
+05228,Santiago del Collado,2010,209
+05228,Santiago del Collado,2011,203
+05228,Santiago del Collado,2012,199
+05228,Santiago del Collado,2013,186
+05228,Santiago del Collado,2014,184
+05228,Santiago del Collado,2015,183
+05228,Santiago del Collado,2016,179
+05228,Santiago del Collado,2017,178
+05228,Santiago del Collado,2018,176
+05228,Santiago del Collado,2019,173
+05228,Santiago del Collado,2020,170
+05228,Santiago del Collado,2021,168
+05228,Santiago del Collado,2022,171
+05228,Santiago del Collado,2023,168
+05228,Santiago del Collado,2024,162
+05228,Santiago del Collado,2025,161
+05229,Santo Domingo de las Posadas,2010,101
+05229,Santo Domingo de las Posadas,2011,105
+05229,Santo Domingo de las Posadas,2012,96
+05229,Santo Domingo de las Posadas,2013,82
+05229,Santo Domingo de las Posadas,2014,79
+05229,Santo Domingo de las Posadas,2015,78
+05229,Santo Domingo de las Posadas,2016,88
+05229,Santo Domingo de las Posadas,2017,79
+05229,Santo Domingo de las Posadas,2018,75
+05229,Santo Domingo de las Posadas,2019,86
+05229,Santo Domingo de las Posadas,2020,69
+05229,Santo Domingo de las Posadas,2021,72
+05229,Santo Domingo de las Posadas,2022,72
+05229,Santo Domingo de las Posadas,2023,72
+05229,Santo Domingo de las Posadas,2024,69
+05229,Santo Domingo de las Posadas,2025,71
+05230,Santo Tomé de Zabarcos,2010,104
+05230,Santo Tomé de Zabarcos,2011,96
+05230,Santo Tomé de Zabarcos,2012,113
+05230,Santo Tomé de Zabarcos,2013,99
+05230,Santo Tomé de Zabarcos,2014,72
+05230,Santo Tomé de Zabarcos,2015,71
+05230,Santo Tomé de Zabarcos,2016,69
+05230,Santo Tomé de Zabarcos,2017,67
+05230,Santo Tomé de Zabarcos,2018,65
+05230,Santo Tomé de Zabarcos,2019,65
+05230,Santo Tomé de Zabarcos,2020,67
+05230,Santo Tomé de Zabarcos,2021,69
+05230,Santo Tomé de Zabarcos,2022,72
+05230,Santo Tomé de Zabarcos,2023,70
+05230,Santo Tomé de Zabarcos,2024,71
+05230,Santo Tomé de Zabarcos,2025,70
+05231,San Vicente de Arévalo,2010,203
+05231,San Vicente de Arévalo,2011,199
+05231,San Vicente de Arévalo,2012,204
+05231,San Vicente de Arévalo,2013,213
+05231,San Vicente de Arévalo,2014,201
+05231,San Vicente de Arévalo,2015,190
+05231,San Vicente de Arévalo,2016,185
+05231,San Vicente de Arévalo,2017,179
+05231,San Vicente de Arévalo,2018,171
+05231,San Vicente de Arévalo,2019,169
+05231,San Vicente de Arévalo,2020,170
+05231,San Vicente de Arévalo,2021,172
+05231,San Vicente de Arévalo,2022,169
+05231,San Vicente de Arévalo,2023,166
+05231,San Vicente de Arévalo,2024,165
+05231,San Vicente de Arévalo,2025,171
+05232,"Serrada, La",2010,126
+05232,"Serrada, La",2011,115
+05232,"Serrada, La",2012,114
+05232,"Serrada, La",2013,96
+05232,"Serrada, La",2014,113
+05232,"Serrada, La",2015,110
+05232,"Serrada, La",2016,117
+05232,"Serrada, La",2017,117
+05232,"Serrada, La",2018,111
+05232,"Serrada, La",2019,117
+05232,"Serrada, La",2020,118
+05232,"Serrada, La",2021,134
+05232,"Serrada, La",2022,125
+05232,"Serrada, La",2023,137
+05232,"Serrada, La",2024,135
+05232,"Serrada, La",2025,132
+05233,Serranillos,2010,288
+05233,Serranillos,2011,282
+05233,Serranillos,2012,278
+05233,Serranillos,2013,273
+05233,Serranillos,2014,272
+05233,Serranillos,2015,262
+05233,Serranillos,2016,250
+05233,Serranillos,2017,247
+05233,Serranillos,2018,250
+05233,Serranillos,2019,247
+05233,Serranillos,2020,243
+05233,Serranillos,2021,245
+05233,Serranillos,2022,244
+05233,Serranillos,2023,279
+05233,Serranillos,2024,252
+05233,Serranillos,2025,247
+05234,Sigeres,2010,62
+05234,Sigeres,2011,59
+05234,Sigeres,2012,58
+05234,Sigeres,2013,51
+05234,Sigeres,2014,50
+05234,Sigeres,2015,53
+05234,Sigeres,2016,46
+05234,Sigeres,2017,43
+05234,Sigeres,2018,43
+05234,Sigeres,2019,46
+05234,Sigeres,2020,45
+05234,Sigeres,2021,41
+05234,Sigeres,2022,42
+05234,Sigeres,2023,41
+05234,Sigeres,2024,41
+05234,Sigeres,2025,41
+05235,Sinlabajos,2010,147
+05235,Sinlabajos,2011,149
+05235,Sinlabajos,2012,148
+05235,Sinlabajos,2013,144
+05235,Sinlabajos,2014,126
+05235,Sinlabajos,2015,127
+05235,Sinlabajos,2016,124
+05235,Sinlabajos,2017,130
+05235,Sinlabajos,2018,124
+05235,Sinlabajos,2019,142
+05235,Sinlabajos,2020,143
+05235,Sinlabajos,2021,141
+05235,Sinlabajos,2022,148
+05235,Sinlabajos,2023,136
+05235,Sinlabajos,2024,135
+05235,Sinlabajos,2025,134
+05236,Solana de Ávila,2010,145
+05236,Solana de Ávila,2011,149
+05236,Solana de Ávila,2012,140
+05236,Solana de Ávila,2013,144
+05236,Solana de Ávila,2014,146
+05236,Solana de Ávila,2015,138
+05236,Solana de Ávila,2016,126
+05236,Solana de Ávila,2017,117
+05236,Solana de Ávila,2018,113
+05236,Solana de Ávila,2019,110
+05236,Solana de Ávila,2020,110
+05236,Solana de Ávila,2021,112
+05236,Solana de Ávila,2022,110
+05236,Solana de Ávila,2023,107
+05236,Solana de Ávila,2024,100
+05236,Solana de Ávila,2025,95
+05237,Solana de Rioalmar,2010,230
+05237,Solana de Rioalmar,2011,217
+05237,Solana de Rioalmar,2012,211
+05237,Solana de Rioalmar,2013,197
+05237,Solana de Rioalmar,2014,191
+05237,Solana de Rioalmar,2015,185
+05237,Solana de Rioalmar,2016,174
+05237,Solana de Rioalmar,2017,173
+05237,Solana de Rioalmar,2018,165
+05237,Solana de Rioalmar,2019,159
+05237,Solana de Rioalmar,2020,151
+05237,Solana de Rioalmar,2021,145
+05237,Solana de Rioalmar,2022,152
+05237,Solana de Rioalmar,2023,149
+05237,Solana de Rioalmar,2024,138
+05237,Solana de Rioalmar,2025,141
+05238,Solosancho,2010,953
+05238,Solosancho,2011,967
+05238,Solosancho,2012,949
+05238,Solosancho,2013,936
+05238,Solosancho,2014,924
+05238,Solosancho,2015,905
+05238,Solosancho,2016,885
+05238,Solosancho,2017,859
+05238,Solosancho,2018,837
+05238,Solosancho,2019,827
+05238,Solosancho,2020,820
+05238,Solosancho,2021,815
+05238,Solosancho,2022,792
+05238,Solosancho,2023,779
+05238,Solosancho,2024,758
+05238,Solosancho,2025,750
+05239,Sotalbo,2010,262
+05239,Sotalbo,2011,255
+05239,Sotalbo,2012,239
+05239,Sotalbo,2013,229
+05239,Sotalbo,2014,228
+05239,Sotalbo,2015,218
+05239,Sotalbo,2016,232
+05239,Sotalbo,2017,237
+05239,Sotalbo,2018,251
+05239,Sotalbo,2019,256
+05239,Sotalbo,2020,232
+05239,Sotalbo,2021,230
+05239,Sotalbo,2022,239
+05239,Sotalbo,2023,247
+05239,Sotalbo,2024,245
+05239,Sotalbo,2025,234
+05240,Sotillo de la Adrada,2010,4775
+05240,Sotillo de la Adrada,2011,4821
+05240,Sotillo de la Adrada,2012,4845
+05240,Sotillo de la Adrada,2013,4830
+05240,Sotillo de la Adrada,2014,4705
+05240,Sotillo de la Adrada,2015,4652
+05240,Sotillo de la Adrada,2016,4621
+05240,Sotillo de la Adrada,2017,4535
+05240,Sotillo de la Adrada,2018,4542
+05240,Sotillo de la Adrada,2019,4590
+05240,Sotillo de la Adrada,2020,4653
+05240,Sotillo de la Adrada,2021,4721
+05240,Sotillo de la Adrada,2022,4762
+05240,Sotillo de la Adrada,2023,4870
+05240,Sotillo de la Adrada,2024,5003
+05240,Sotillo de la Adrada,2025,5081
+05241,"Tiemblo, El",2010,4302
+05241,"Tiemblo, El",2011,4442
+05241,"Tiemblo, El",2012,4461
+05241,"Tiemblo, El",2013,4257
+05241,"Tiemblo, El",2014,4301
+05241,"Tiemblo, El",2015,4231
+05241,"Tiemblo, El",2016,4190
+05241,"Tiemblo, El",2017,4143
+05241,"Tiemblo, El",2018,4097
+05241,"Tiemblo, El",2019,4109
+05241,"Tiemblo, El",2020,4180
+05241,"Tiemblo, El",2021,4414
+05241,"Tiemblo, El",2022,4373
+05241,"Tiemblo, El",2023,4445
+05241,"Tiemblo, El",2024,4526
+05241,"Tiemblo, El",2025,4582
+05242,Tiñosillos,2010,841
+05242,Tiñosillos,2011,840
+05242,Tiñosillos,2012,834
+05242,Tiñosillos,2013,812
+05242,Tiñosillos,2014,804
+05242,Tiñosillos,2015,790
+05242,Tiñosillos,2016,797
+05242,Tiñosillos,2017,802
+05242,Tiñosillos,2018,796
+05242,Tiñosillos,2019,787
+05242,Tiñosillos,2020,775
+05242,Tiñosillos,2021,766
+05242,Tiñosillos,2022,760
+05242,Tiñosillos,2023,759
+05242,Tiñosillos,2024,756
+05242,Tiñosillos,2025,732
+05243,Tolbaños,2010,123
+05243,Tolbaños,2011,111
+05243,Tolbaños,2012,107
+05243,Tolbaños,2013,105
+05243,Tolbaños,2014,101
+05243,Tolbaños,2015,95
+05243,Tolbaños,2016,86
+05243,Tolbaños,2017,95
+05243,Tolbaños,2018,85
+05243,Tolbaños,2019,82
+05243,Tolbaños,2020,78
+05243,Tolbaños,2021,76
+05243,Tolbaños,2022,82
+05243,Tolbaños,2023,82
+05243,Tolbaños,2024,86
+05243,Tolbaños,2025,87
+05244,Tormellas,2010,71
+05244,Tormellas,2011,69
+05244,Tormellas,2012,65
+05244,Tormellas,2013,63
+05244,Tormellas,2014,60
+05244,Tormellas,2015,55
+05244,Tormellas,2016,50
+05244,Tormellas,2017,46
+05244,Tormellas,2018,41
+05244,Tormellas,2019,40
+05244,Tormellas,2020,37
+05244,Tormellas,2021,37
+05244,Tormellas,2022,37
+05244,Tormellas,2023,36
+05244,Tormellas,2024,35
+05244,Tormellas,2025,35
+05245,Tornadizos de Ávila,2010,414
+05245,Tornadizos de Ávila,2011,424
+05245,Tornadizos de Ávila,2012,397
+05245,Tornadizos de Ávila,2013,370
+05245,Tornadizos de Ávila,2014,399
+05245,Tornadizos de Ávila,2015,432
+05245,Tornadizos de Ávila,2016,435
+05245,Tornadizos de Ávila,2017,432
+05245,Tornadizos de Ávila,2018,435
+05245,Tornadizos de Ávila,2019,417
+05245,Tornadizos de Ávila,2020,418
+05245,Tornadizos de Ávila,2021,429
+05245,Tornadizos de Ávila,2022,451
+05245,Tornadizos de Ávila,2023,456
+05245,Tornadizos de Ávila,2024,465
+05245,Tornadizos de Ávila,2025,458
+05246,Tórtoles,2010,82
+05246,Tórtoles,2011,75
+05246,Tórtoles,2012,73
+05246,Tórtoles,2013,71
+05246,Tórtoles,2014,65
+05246,Tórtoles,2015,64
+05246,Tórtoles,2016,63
+05246,Tórtoles,2017,62
+05246,Tórtoles,2018,60
+05246,Tórtoles,2019,51
+05246,Tórtoles,2020,46
+05246,Tórtoles,2021,47
+05246,Tórtoles,2022,43
+05246,Tórtoles,2023,37
+05246,Tórtoles,2024,38
+05246,Tórtoles,2025,37
+05247,"Torre, La",2010,279
+05247,"Torre, La",2011,264
+05247,"Torre, La",2012,272
+05247,"Torre, La",2013,288
+05247,"Torre, La",2014,285
+05247,"Torre, La",2015,273
+05247,"Torre, La",2016,261
+05247,"Torre, La",2017,246
+05247,"Torre, La",2018,239
+05247,"Torre, La",2019,239
+05247,"Torre, La",2020,230
+05247,"Torre, La",2021,219
+05247,"Torre, La",2022,238
+05247,"Torre, La",2023,223
+05247,"Torre, La",2024,212
+05247,"Torre, La",2025,209
+05249,Umbrías,2010,132
+05249,Umbrías,2011,127
+05249,Umbrías,2012,127
+05249,Umbrías,2013,119
+05249,Umbrías,2014,117
+05249,Umbrías,2015,117
+05249,Umbrías,2016,113
+05249,Umbrías,2017,105
+05249,Umbrías,2018,105
+05249,Umbrías,2019,99
+05249,Umbrías,2020,96
+05249,Umbrías,2021,103
+05249,Umbrías,2022,100
+05249,Umbrías,2023,103
+05249,Umbrías,2024,100
+05249,Umbrías,2025,100
+05251,Vadillo de la Sierra,2010,89
+05251,Vadillo de la Sierra,2011,89
+05251,Vadillo de la Sierra,2012,80
+05251,Vadillo de la Sierra,2013,76
+05251,Vadillo de la Sierra,2014,72
+05251,Vadillo de la Sierra,2015,70
+05251,Vadillo de la Sierra,2016,63
+05251,Vadillo de la Sierra,2017,57
+05251,Vadillo de la Sierra,2018,67
+05251,Vadillo de la Sierra,2019,60
+05251,Vadillo de la Sierra,2020,54
+05251,Vadillo de la Sierra,2021,58
+05251,Vadillo de la Sierra,2022,63
+05251,Vadillo de la Sierra,2023,58
+05251,Vadillo de la Sierra,2024,51
+05251,Vadillo de la Sierra,2025,50
+05252,Valdecasa,2010,75
+05252,Valdecasa,2011,75
+05252,Valdecasa,2012,70
+05252,Valdecasa,2013,65
+05252,Valdecasa,2014,61
+05252,Valdecasa,2015,77
+05252,Valdecasa,2016,72
+05252,Valdecasa,2017,70
+05252,Valdecasa,2018,62
+05252,Valdecasa,2019,61
+05252,Valdecasa,2020,59
+05252,Valdecasa,2021,60
+05252,Valdecasa,2022,61
+05252,Valdecasa,2023,57
+05252,Valdecasa,2024,56
+05252,Valdecasa,2025,54
+05253,Vega de Santa María,2010,98
+05253,Vega de Santa María,2011,102
+05253,Vega de Santa María,2012,96
+05253,Vega de Santa María,2013,86
+05253,Vega de Santa María,2014,96
+05253,Vega de Santa María,2015,94
+05253,Vega de Santa María,2016,89
+05253,Vega de Santa María,2017,87
+05253,Vega de Santa María,2018,85
+05253,Vega de Santa María,2019,83
+05253,Vega de Santa María,2020,77
+05253,Vega de Santa María,2021,71
+05253,Vega de Santa María,2022,76
+05253,Vega de Santa María,2023,76
+05253,Vega de Santa María,2024,86
+05253,Vega de Santa María,2025,88
+05254,Velayos,2010,243
+05254,Velayos,2011,266
+05254,Velayos,2012,262
+05254,Velayos,2013,254
+05254,Velayos,2014,248
+05254,Velayos,2015,234
+05254,Velayos,2016,224
+05254,Velayos,2017,220
+05254,Velayos,2018,213
+05254,Velayos,2019,211
+05254,Velayos,2020,214
+05254,Velayos,2021,212
+05254,Velayos,2022,214
+05254,Velayos,2023,211
+05254,Velayos,2024,217
+05254,Velayos,2025,203
+05256,Villaflor,2010,134
+05256,Villaflor,2011,136
+05256,Villaflor,2012,134
+05256,Villaflor,2013,128
+05256,Villaflor,2014,130
+05256,Villaflor,2015,126
+05256,Villaflor,2016,122
+05256,Villaflor,2017,120
+05256,Villaflor,2018,117
+05256,Villaflor,2019,113
+05256,Villaflor,2020,111
+05256,Villaflor,2021,103
+05256,Villaflor,2022,104
+05256,Villaflor,2023,102
+05256,Villaflor,2024,99
+05256,Villaflor,2025,100
+05257,Villafranca de la Sierra,2010,152
+05257,Villafranca de la Sierra,2011,158
+05257,Villafranca de la Sierra,2012,151
+05257,Villafranca de la Sierra,2013,142
+05257,Villafranca de la Sierra,2014,136
+05257,Villafranca de la Sierra,2015,134
+05257,Villafranca de la Sierra,2016,128
+05257,Villafranca de la Sierra,2017,128
+05257,Villafranca de la Sierra,2018,132
+05257,Villafranca de la Sierra,2019,134
+05257,Villafranca de la Sierra,2020,129
+05257,Villafranca de la Sierra,2021,141
+05257,Villafranca de la Sierra,2022,143
+05257,Villafranca de la Sierra,2023,130
+05257,Villafranca de la Sierra,2024,134
+05257,Villafranca de la Sierra,2025,128
+05258,Villanueva de Gómez,2010,151
+05258,Villanueva de Gómez,2011,144
+05258,Villanueva de Gómez,2012,144
+05258,Villanueva de Gómez,2013,138
+05258,Villanueva de Gómez,2014,144
+05258,Villanueva de Gómez,2015,142
+05258,Villanueva de Gómez,2016,140
+05258,Villanueva de Gómez,2017,138
+05258,Villanueva de Gómez,2018,132
+05258,Villanueva de Gómez,2019,115
+05258,Villanueva de Gómez,2020,115
+05258,Villanueva de Gómez,2021,116
+05258,Villanueva de Gómez,2022,116
+05258,Villanueva de Gómez,2023,115
+05258,Villanueva de Gómez,2024,115
+05258,Villanueva de Gómez,2025,119
+05259,Villanueva del Aceral,2010,159
+05259,Villanueva del Aceral,2011,158
+05259,Villanueva del Aceral,2012,155
+05259,Villanueva del Aceral,2013,145
+05259,Villanueva del Aceral,2014,141
+05259,Villanueva del Aceral,2015,139
+05259,Villanueva del Aceral,2016,138
+05259,Villanueva del Aceral,2017,131
+05259,Villanueva del Aceral,2018,122
+05259,Villanueva del Aceral,2019,118
+05259,Villanueva del Aceral,2020,109
+05259,Villanueva del Aceral,2021,105
+05259,Villanueva del Aceral,2022,106
+05259,Villanueva del Aceral,2023,97
+05259,Villanueva del Aceral,2024,92
+05259,Villanueva del Aceral,2025,86
+05260,Villanueva del Campillo,2010,123
+05260,Villanueva del Campillo,2011,120
+05260,Villanueva del Campillo,2012,112
+05260,Villanueva del Campillo,2013,100
+05260,Villanueva del Campillo,2014,104
+05260,Villanueva del Campillo,2015,100
+05260,Villanueva del Campillo,2016,100
+05260,Villanueva del Campillo,2017,99
+05260,Villanueva del Campillo,2018,103
+05260,Villanueva del Campillo,2019,101
+05260,Villanueva del Campillo,2020,101
+05260,Villanueva del Campillo,2021,107
+05260,Villanueva del Campillo,2022,110
+05260,Villanueva del Campillo,2023,105
+05260,Villanueva del Campillo,2024,101
+05260,Villanueva del Campillo,2025,107
+05261,Villar de Corneja,2010,50
+05261,Villar de Corneja,2011,48
+05261,Villar de Corneja,2012,48
+05261,Villar de Corneja,2013,55
+05261,Villar de Corneja,2014,45
+05261,Villar de Corneja,2015,41
+05261,Villar de Corneja,2016,40
+05261,Villar de Corneja,2017,37
+05261,Villar de Corneja,2018,39
+05261,Villar de Corneja,2019,33
+05261,Villar de Corneja,2020,35
+05261,Villar de Corneja,2021,37
+05261,Villar de Corneja,2022,38
+05261,Villar de Corneja,2023,37
+05261,Villar de Corneja,2024,36
+05261,Villar de Corneja,2025,31
+05262,Villarejo del Valle,2010,448
+05262,Villarejo del Valle,2011,433
+05262,Villarejo del Valle,2012,424
+05262,Villarejo del Valle,2013,408
+05262,Villarejo del Valle,2014,394
+05262,Villarejo del Valle,2015,380
+05262,Villarejo del Valle,2016,391
+05262,Villarejo del Valle,2017,381
+05262,Villarejo del Valle,2018,363
+05262,Villarejo del Valle,2019,347
+05262,Villarejo del Valle,2020,328
+05262,Villarejo del Valle,2021,332
+05262,Villarejo del Valle,2022,322
+05262,Villarejo del Valle,2023,327
+05262,Villarejo del Valle,2024,314
+05262,Villarejo del Valle,2025,304
+05263,Villatoro,2010,202
+05263,Villatoro,2011,195
+05263,Villatoro,2012,191
+05263,Villatoro,2013,188
+05263,Villatoro,2014,191
+05263,Villatoro,2015,184
+05263,Villatoro,2016,181
+05263,Villatoro,2017,178
+05263,Villatoro,2018,166
+05263,Villatoro,2019,162
+05263,Villatoro,2020,157
+05263,Villatoro,2021,159
+05263,Villatoro,2022,156
+05263,Villatoro,2023,152
+05263,Villatoro,2024,161
+05263,Villatoro,2025,150
+05264,Viñegra de Moraña,2010,63
+05264,Viñegra de Moraña,2011,59
+05264,Viñegra de Moraña,2012,57
+05264,Viñegra de Moraña,2013,55
+05264,Viñegra de Moraña,2014,53
+05264,Viñegra de Moraña,2015,49
+05264,Viñegra de Moraña,2016,48
+05264,Viñegra de Moraña,2017,48
+05264,Viñegra de Moraña,2018,58
+05264,Viñegra de Moraña,2019,57
+05264,Viñegra de Moraña,2020,53
+05264,Viñegra de Moraña,2021,50
+05264,Viñegra de Moraña,2022,46
+05264,Viñegra de Moraña,2023,47
+05264,Viñegra de Moraña,2024,48
+05264,Viñegra de Moraña,2025,49
+05265,Vita,2010,98
+05265,Vita,2011,95
+05265,Vita,2012,92
+05265,Vita,2013,79
+05265,Vita,2014,90
+05265,Vita,2015,84
+05265,Vita,2016,84
+05265,Vita,2017,87
+05265,Vita,2018,87
+05265,Vita,2019,84
+05265,Vita,2020,83
+05265,Vita,2021,80
+05265,Vita,2022,84
+05265,Vita,2023,79
+05265,Vita,2024,71
+05265,Vita,2025,81
+05266,Zapardiel de la Cañada,2010,120
+05266,Zapardiel de la Cañada,2011,119
+05266,Zapardiel de la Cañada,2012,114
+05266,Zapardiel de la Cañada,2013,110
+05266,Zapardiel de la Cañada,2014,103
+05266,Zapardiel de la Cañada,2015,104
+05266,Zapardiel de la Cañada,2016,98
+05266,Zapardiel de la Cañada,2017,98
+05266,Zapardiel de la Cañada,2018,97
+05266,Zapardiel de la Cañada,2019,94
+05266,Zapardiel de la Cañada,2020,91
+05266,Zapardiel de la Cañada,2021,85
+05266,Zapardiel de la Cañada,2022,88
+05266,Zapardiel de la Cañada,2023,83
+05266,Zapardiel de la Cañada,2024,84
+05266,Zapardiel de la Cañada,2025,83
+05267,Zapardiel de la Ribera,2010,129
+05267,Zapardiel de la Ribera,2011,124
+05267,Zapardiel de la Ribera,2012,119
+05267,Zapardiel de la Ribera,2013,117
+05267,Zapardiel de la Ribera,2014,114
+05267,Zapardiel de la Ribera,2015,111
+05267,Zapardiel de la Ribera,2016,114
+05267,Zapardiel de la Ribera,2017,113
+05267,Zapardiel de la Ribera,2018,115
+05267,Zapardiel de la Ribera,2019,116
+05267,Zapardiel de la Ribera,2020,107
+05267,Zapardiel de la Ribera,2021,100
+05267,Zapardiel de la Ribera,2022,92
+05267,Zapardiel de la Ribera,2023,84
+05267,Zapardiel de la Ribera,2024,92
+05267,Zapardiel de la Ribera,2025,90
+05901,San Juan de Gredos,2010,354
+05901,San Juan de Gredos,2011,338
+05901,San Juan de Gredos,2012,317
+05901,San Juan de Gredos,2013,291
+05901,San Juan de Gredos,2014,287
+05901,San Juan de Gredos,2015,291
+05901,San Juan de Gredos,2016,269
+05901,San Juan de Gredos,2017,265
+05901,San Juan de Gredos,2018,251
+05901,San Juan de Gredos,2019,256
+05901,San Juan de Gredos,2020,247
+05901,San Juan de Gredos,2021,255
+05901,San Juan de Gredos,2022,251
+05901,San Juan de Gredos,2023,248
+05901,San Juan de Gredos,2024,228
+05901,San Juan de Gredos,2025,219
+05902,Santa María del Cubillo,2010,340
+05902,Santa María del Cubillo,2011,359
+05902,Santa María del Cubillo,2012,338
+05902,Santa María del Cubillo,2013,340
+05902,Santa María del Cubillo,2014,350
+05902,Santa María del Cubillo,2015,337
+05902,Santa María del Cubillo,2016,313
+05902,Santa María del Cubillo,2017,309
+05902,Santa María del Cubillo,2018,314
+05902,Santa María del Cubillo,2019,317
+05902,Santa María del Cubillo,2020,303
+05902,Santa María del Cubillo,2021,314
+05902,Santa María del Cubillo,2022,305
+05902,Santa María del Cubillo,2023,315
+05902,Santa María del Cubillo,2024,322
+05902,Santa María del Cubillo,2025,308
+05903,Diego del Carpio,2010,185
+05903,Diego del Carpio,2011,178
+05903,Diego del Carpio,2012,175
+05903,Diego del Carpio,2013,166
+05903,Diego del Carpio,2014,158
+05903,Diego del Carpio,2015,161
+05903,Diego del Carpio,2016,154
+05903,Diego del Carpio,2017,148
+05903,Diego del Carpio,2018,147
+05903,Diego del Carpio,2019,139
+05903,Diego del Carpio,2020,126
+05903,Diego del Carpio,2021,117
+05903,Diego del Carpio,2022,116
+05903,Diego del Carpio,2023,108
+05903,Diego del Carpio,2024,106
+05903,Diego del Carpio,2025,107
+05904,Santiago del Tormes,2010,162
+05904,Santiago del Tormes,2011,161
+05904,Santiago del Tormes,2012,156
+05904,Santiago del Tormes,2013,165
+05904,Santiago del Tormes,2014,151
+05904,Santiago del Tormes,2015,146
+05904,Santiago del Tormes,2016,136
+05904,Santiago del Tormes,2017,130
+05904,Santiago del Tormes,2018,122
+05904,Santiago del Tormes,2019,118
+05904,Santiago del Tormes,2020,114
+05904,Santiago del Tormes,2021,110
+05904,Santiago del Tormes,2022,112
+05904,Santiago del Tormes,2023,110
+05904,Santiago del Tormes,2024,107
+05904,Santiago del Tormes,2025,104
+05905,Villanueva de Ávila,2010,250
+05905,Villanueva de Ávila,2011,287
+05905,Villanueva de Ávila,2012,252
+05905,Villanueva de Ávila,2013,232
+05905,Villanueva de Ávila,2014,227
+05905,Villanueva de Ávila,2015,239
+05905,Villanueva de Ávila,2016,226
+05905,Villanueva de Ávila,2017,224
+05905,Villanueva de Ávila,2018,254
+05905,Villanueva de Ávila,2019,226
+05905,Villanueva de Ávila,2020,217
+05905,Villanueva de Ávila,2021,217
+05905,Villanueva de Ávila,2022,247
+05905,Villanueva de Ávila,2023,230
+05905,Villanueva de Ávila,2024,227
+05905,Villanueva de Ávila,2025,202
