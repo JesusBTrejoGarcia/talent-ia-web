@@ -881,7 +881,7 @@ pages['quienes-somos.html'] = page('quienes-somos.html', 'Quiénes somos', 'Tale
   <div class="head"><div class="eyebrow">Equipo</div><h2>Quiénes lo hacen</h2></div>
   <div class="grid g2">
     <div class="card"><span class="kicker">Fundador y director general</span><h3>Jesús Trejo García</h3><p>Analista de proyectos de desarrollo. Trabaja con Microsoft 365, SharePoint y Azure, y combina metodologías de desarrollo con DevOps para llevar los proyectos de la idea a producción.</p></div>
-    <div class="card"><span class="kicker">Socio</span><h3>Jesús Martínez</h3><p>Socio de Talent-ia en los proyectos de territorio y en el desarrollo de negocio.</p></div>
+    <div class="card"><span class="kicker">Director de Desarrollo de Negocio</span><h3>Jesús Martínez</h3><p>Socio de Talent-ia y responsable del desarrollo de negocio.</p></div>
   </div>
 </div></section>
 <section class="band band-stone"><div class="wrap split">
