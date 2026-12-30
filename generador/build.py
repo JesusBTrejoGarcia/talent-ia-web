@@ -656,7 +656,7 @@ pages['proyectos.html'] = page('proyectos.html', 'Proyectos', 'Brújula Rural, e
   <div class="wrap" style="display:grid;gap:72px">
     <div class="feature">
       <div class="media" style="background:#FFFFFF;border:1px solid var(--line);padding:16px;display:flex;align-items:center">{POPMAP}</div>
-      <div class="body"><div class="tags"><span class="tag">Territorio</span><span class="status">MVP en desarrollo</span></div><h2>Brújula Rural</h2><p>Observatorio territorial de la provincia de Ávila: indicadores oficiales por municipio, iniciativas vinculadas y un dashboard de evolución para técnicos, ayuntamientos y financiadores.</p><a class="more" href="brujula-rural.html">Ver el proyecto</a></div>
+      <div class="body"><div class="tags"><span class="tag">Territorio</span><span class="status">En producción</span></div><h2>Brújula Rural</h2><p>Observatorio territorial de la provincia de Ávila: indicadores oficiales por municipio, iniciativas vinculadas y un dashboard de evolución para técnicos, ayuntamientos y financiadores.</p><a class="more" href="brujula-rural.html">Ver el proyecto</a></div>
     </div>
     <div class="feature flip">
       <div class="media" style="background:#FFFFFF;border:1px solid var(--line);padding:16px;display:flex;align-items:center">{SOLARMAP}</div>
@@ -687,7 +687,7 @@ pages['brujula-rural.html'] = page('brujula-rural.html', 'Brújula Rural', 'Brú
   [('index.html', 'Inicio'), ('proyectos.html', 'Proyectos'), (None, 'Brújula Rural')], 'Una iniciativa de Talent-ia',
   'Brújula Rural: cada pueblo de Ávila, en datos',
   'Observatorio territorial de la provincia de Ávila. Reúne indicadores oficiales por municipio, los vincula con iniciativas, negocios y noticias, y ofrece un dashboard de evolución para técnicos, ayuntamientos y financiadores.',
-  '<div class="tags" style="margin-top:6px"><span class="status">MVP en desarrollo · primera edición: Ávila</span></div>') + f'''
+  '<div class="tags" style="margin-top:6px"><span class="status">En producción · primera edición: Ávila</span></div>') + f'''
 <section class="band">
   <div class="wrap split">
     <div class="stack">
@@ -709,7 +709,7 @@ pages['brujula-rural.html'] = page('brujula-rural.html', 'Brújula Rural', 'Brú
 </section>
 <section class="band band-stone">
   <div class="wrap">
-    <div class="head"><div class="eyebrow">Qué tendrá</div><h2>Para quién y para qué</h2></div>
+    <div class="head"><div class="eyebrow">Qué ofrece</div><h2>Para quién y para qué</h2></div>
     <div class="grid g3">
       <div class="card"><h3>Vecinos y emprendedores</h3><p>Ficha pública de cada municipio y mapa provincial para conocer la situación real de cada pueblo antes de instalarse o emprender.</p></div>
       <div class="card"><h3>Ayuntamientos</h3><p>Acceso para declarar los servicios básicos del municipio y dar de alta iniciativas vinculadas a sus indicadores.</p></div>
